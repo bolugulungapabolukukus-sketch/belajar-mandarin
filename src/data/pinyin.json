@@ -1,0 +1,261 @@
+{
+  "units": [
+    {
+      "id": "p1-nada",
+      "kind": "tones",
+      "title": "Empat nada + nada netral",
+      "minutes": 10,
+      "intro": [
+        "Mandarin adalah bahasa bernada: suku kata yang sama dengan nada berbeda = kata berbeda. Misalnya mā (ibu), má (rami), mǎ (kuda), mà (memaki).",
+        "Ada 4 nada utama dan 1 nada netral (pendek, ringan, tanpa tanda). Dengarkan dulu, tirukan dengan menggerakkan tangan mengikuti garis nada."
+      ],
+      "tips": [
+        "Bayangkan skala suara 1-5. Nada 1 = 55 (tinggi datar), nada 2 = 35 (naik seperti bertanya 'hah?'), nada 3 = 214 (turun lalu naik), nada 4 = 51 (turun tajam seperti memerintah 'Stop!').",
+        "Nada 3 yang berdiri sebelum suku kata lain biasanya hanya turun (nada 3 setengah). Penuh naik hanya di akhir kalimat/kata tunggal."
+      ],
+      "tones": [
+        { "n": 1, "name": "Nada 1 — datar tinggi", "mark": "ā", "contour": "55", "desc": "Tinggi dan rata, seperti menyanyikan satu nada panjang.", "ex": ["妈", "ma1", "ibu"] },
+        { "n": 2, "name": "Nada 2 — naik", "mark": "á", "contour": "35", "desc": "Naik dari menengah ke tinggi, seperti 'hah?' heran.", "ex": ["麻", "ma2", "rami"] },
+        { "n": 3, "name": "Nada 3 — turun-naik", "mark": "ǎ", "contour": "214", "desc": "Turun rendah dulu, lalu naik sedikit. Suara 'tertekan' di tenggorokan.", "ex": ["马", "ma3", "kuda"] },
+        { "n": 4, "name": "Nada 4 — turun tajam", "mark": "à", "contour": "51", "desc": "Turun cepat dari tinggi ke rendah, seperti perintah tegas.", "ex": ["骂", "ma4", "memaki"] },
+        { "n": 5, "name": "Nada netral", "mark": "a", "contour": "·", "desc": "Pendek, ringan, tanpa tanda nada; tinggi mengikuti suku kata sebelumnya.", "ex": ["吗", "ma5", "partikel tanya"] }
+      ],
+      "sets": [
+        { "base": "ma", "items": [["妈", "ma1"], ["麻", "ma2"], ["马", "ma3"], ["骂", "ma4"]] },
+        { "base": "ba", "items": [["八", "ba1"], ["拔", "ba2"], ["把", "ba3"], ["爸", "ba4"]] },
+        { "base": "shu", "items": [["书", "shu1"], ["熟", "shu2"], ["鼠", "shu3"], ["树", "shu4"]] },
+        { "base": "yi", "items": [["衣", "yi1"], ["姨", "yi2"], ["椅", "yi3"], ["意", "yi4"]] },
+        { "base": "wen", "items": [["温", "wen1"], ["文", "wen2"], ["吻", "wen3"], ["问", "wen4"]] },
+        { "base": "tang", "items": [["汤", "tang1"], ["糖", "tang2"], ["躺", "tang3"], ["烫", "tang4"]] },
+        { "base": "ji", "items": [["鸡", "ji1"], ["极", "ji2"], ["几", "ji3"], ["记", "ji4"]] }
+      ],
+      "srsSets": ["ma", "ba", "shu", "yi"]
+    },
+    {
+      "id": "p2-pasangan",
+      "kind": "pairs",
+      "title": "Pasangan nada (dua suku kata)",
+      "minutes": 10,
+      "intro": [
+        "Kata Mandarin umumnya dua suku kata, jadi yang dilatih bukan nada tunggal tetapi pasangan nada: 4 × 4 = 16 pola, plus pola dengan nada netral.",
+        "Latih telinga: dengarkan satu kata, tentukan polanya. Contoh 1-2 artinya suku kata pertama nada 1, kedua nada 2."
+      ],
+      "tips": [
+        "Pola 3-3 sengaja tidak masuk latihan telinga di unit ini: nada 3 + nada 3 berubah menjadi 2-3 (dibahas di unit perubahan nada).",
+        "Nada netral: setelah nada 1 ia terdengar rendah, setelah nada 2 sedang, setelah nada 3 tinggi, setelah nada 4 rendah."
+      ],
+      "pairs": [
+        { "pat": "1-1", "words": [["今天", "jin1 tian1", "hari ini"], ["医生", "yi1 sheng1", "dokter"], ["飞机", "fei1 ji1", "pesawat"]] },
+        { "pat": "1-2", "words": [["中国", "zhong1 guo2", "Tiongkok"], ["今年", "jin1 nian2", "tahun ini"], ["公园", "gong1 yuan2", "taman"]] },
+        { "pat": "1-3", "words": [["开水", "kai1 shui3", "air panas"], ["钢笔", "gang1 bi3", "pulpen"], ["出口", "chu1 kou3", "pintu keluar"]] },
+        { "pat": "1-4", "words": [["工作", "gong1 zuo4", "pekerjaan"], ["说话", "shuo1 hua4", "berbicara"], ["吃饭", "chi1 fan4", "makan"]] },
+        { "pat": "2-1", "words": [["明天", "ming2 tian1", "besok"], ["昨天", "zuo2 tian1", "kemarin"], ["回家", "hui2 jia1", "pulang"]] },
+        { "pat": "2-2", "words": [["同学", "tong2 xue2", "teman sekelas"], ["学习", "xue2 xi2", "belajar"], ["红茶", "hong2 cha2", "teh hitam"]] },
+        { "pat": "2-3", "words": [["牛奶", "niu2 nai3", "susu"], ["啤酒", "pi2 jiu3", "bir"], ["完美", "wan2 mei3", "sempurna"]] },
+        { "pat": "2-4", "words": [["同意", "tong2 yi4", "setuju"], ["学校", "xue2 xiao4", "sekolah"], ["红色", "hong2 se4", "warna merah"]] },
+        { "pat": "3-1", "words": [["老师", "lao3 shi1", "guru"], ["北京", "bei3 jing1", "Beijing"], ["手机", "shou3 ji1", "ponsel"]] },
+        { "pat": "3-2", "words": [["语言", "yu3 yan2", "bahasa"], ["起床", "qi3 chuang2", "bangun tidur"], ["旅游", "lü3 you2", "wisata"]] },
+        { "pat": "3-4", "words": [["米饭", "mi3 fan4", "nasi"], ["感谢", "gan3 xie4", "berterima kasih"], ["好看", "hao3 kan4", "bagus dilihat"]] },
+        { "pat": "4-1", "words": [["上班", "shang4 ban1", "berangkat kerja"], ["汽车", "qi4 che1", "mobil"], ["电梯", "dian4 ti1", "lift"]] },
+        { "pat": "4-2", "words": [["问题", "wen4 ti2", "masalah/pertanyaan"], ["大学", "da4 xue2", "universitas"], ["后来", "hou4 lai2", "kemudian"]] },
+        { "pat": "4-3", "words": [["电脑", "dian4 nao3", "komputer"], ["报纸", "bao4 zhi3", "koran"], ["汉语", "han4 yu3", "bahasa Mandarin"]] },
+        { "pat": "4-4", "words": [["现在", "xian4 zai4", "sekarang"], ["再见", "zai4 jian4", "sampai jumpa"], ["电话", "dian4 hua4", "telepon"]] },
+        { "pat": "1-5", "words": [["妈妈", "ma1 ma5", "ibu"], ["哥哥", "ge1 ge5", "kakak laki-laki"]] },
+        { "pat": "2-5", "words": [["朋友", "peng2 you5", "teman"], ["什么", "shen2 me5", "apa"]] },
+        { "pat": "3-5", "words": [["我们", "wo3 men5", "kami/kita"], ["椅子", "yi3 zi5", "kursi"]] },
+        { "pat": "4-5", "words": [["爸爸", "ba4 ba5", "ayah"], ["谢谢", "xie4 xie5", "terima kasih"]] }
+      ]
+    },
+    {
+      "id": "p3-inisial1",
+      "kind": "initials",
+      "title": "Inisial 1: b p m f d t n l g k h",
+      "minutes": 12,
+      "intro": [
+        "Inisial adalah konsonan pembuka suku kata. Ada 21 inisial. Unit ini membahas 11 yang paling dekat dengan bunyi Indonesia.",
+        "Kunci terbesar: pasangan 'tanpa hembusan' (b d g) vs 'dengan hembusan napas' (p t k). Di Mandarin keduanya berbeda arti. Letakkan selembar tisu di depan bibir: tisu harus bergerak untuk p, t, k, dan nyaris diam untuk b, d, g."
+      ],
+      "tips": ["Contoh yang diputar adalah satu suku kata utuh (inisial + final), karena inisial tidak bisa diucapkan sendiri dengan jelas."],
+      "items": [
+        { "s": "b", "ex": ["爸", "ba4"], "partner": "p", "desc": "Mirip 'p' pada 'pagi': bibir lepas tanpa hembusan napas." },
+        { "s": "p", "ex": ["怕", "pa4"], "partner": "b", "desc": "Seperti b tetapi dengan hembusan napas kuat (tisu bergerak)." },
+        { "s": "m", "ex": ["妈", "ma1"], "desc": "Seperti 'm' Indonesia." },
+        { "s": "f", "ex": ["法", "fa3"], "desc": "Seperti 'f' Indonesia: gigi atas menyentuh bibir bawah." },
+        { "s": "d", "ex": ["大", "da4"], "partner": "t", "desc": "Mirip 't' pada 'tadi': tanpa hembusan napas." },
+        { "s": "t", "ex": ["他", "ta1"], "partner": "d", "desc": "Seperti d tetapi dengan hembusan napas kuat." },
+        { "s": "n", "ex": ["拿", "na2"], "desc": "Seperti 'n' Indonesia." },
+        { "s": "l", "ex": ["辣", "la4"], "desc": "Seperti 'l' Indonesia." },
+        { "s": "g", "ex": ["哥", "ge1"], "partner": "k", "desc": "Mirip 'k' pada 'kapal': tanpa hembusan napas." },
+        { "s": "k", "ex": ["渴", "ke3"], "partner": "g", "desc": "Seperti g tetapi dengan hembusan napas kuat." },
+        { "s": "h", "ex": ["喝", "he1"], "desc": "Seperti 'h' tetapi lebih berat dari tenggorokan, mirip 'kh' ringan." }
+      ]
+    },
+    {
+      "id": "p4-inisial2",
+      "kind": "initials",
+      "title": "Inisial 2: j q x, zh ch sh r, z c s",
+      "minutes": 14,
+      "intro": [
+        "Sepuluh inisial sisanya paling sering membingungkan pemula karena posisi lidahnya tidak ada di bahasa Indonesia. Pelajari sebagai tiga kelompok: j-q-x (lidah datar, senyum), zh-ch-sh-r (lidah melengkung ke belakang), z-c-s (ujung lidah di gigi).",
+        "Pola yang sama berulang: satu inisial tanpa hembusan (j, zh, z), satu dengan hembusan (q, ch, c)."
+      ],
+      "tips": [
+        "j q x hanya bergabung dengan final berawalan i atau ü.",
+        "zh ch sh r z c s bergabung dengan 'i' khusus yang bunyinya dengung (bukan 'i' biasa): zhi, chi, shi, ri, zi, ci, si."
+      ],
+      "items": [
+        { "s": "j", "ex": ["鸡", "ji1"], "partner": "q", "desc": "Mirip 'c' pada 'cinta' tanpa hembusan; ujung lidah di balik gigi bawah, bibir tersenyum." },
+        { "s": "q", "ex": ["七", "qi1"], "partner": "j", "desc": "Seperti j tetapi dengan hembusan napas kuat." },
+        { "s": "x", "ex": ["西", "xi1"], "desc": "Mirip 'sy' lembut dengan bibir ditarik ke samping." },
+        { "s": "zh", "ex": ["知", "zhi1"], "partner": "ch", "desc": "Ujung lidah melengkung ke langit-langit, lalu seperti 'j' tanpa hembusan." },
+        { "s": "ch", "ex": ["吃", "chi1"], "partner": "zh", "desc": "Seperti zh tetapi dengan hembusan napas kuat." },
+        { "s": "sh", "ex": ["是", "shi4"], "partner": "r", "desc": "Seperti 'sy' dengan ujung lidah melengkung ke belakang." },
+        { "s": "r", "ex": ["日", "ri4"], "partner": "sh", "desc": "Seperti sh tetapi bersuara; mirip 'j' pada kata Prancis 'jour'." },
+        { "s": "z", "ex": ["字", "zi4"], "partner": "c", "desc": "Seperti 'ts' pada 'tsunami', tanpa hembusan napas." },
+        { "s": "c", "ex": ["次", "ci4"], "partner": "z", "desc": "Seperti z tetapi dengan hembusan napas kuat." },
+        { "s": "s", "ex": ["四", "si4"], "desc": "Seperti 's' Indonesia." }
+      ]
+    },
+    {
+      "id": "p5-final1",
+      "kind": "finals",
+      "title": "Final 1: vokal dasar dan majemuk",
+      "minutes": 12,
+      "intro": [
+        "Final adalah bagian suku kata setelah inisial (vokal, kadang diikuti n/ng). Mulai dari 6 vokal dasar a o e i u ü, lalu 4 vokal majemuk ai ei ao ou."
+      ],
+      "tips": [
+        "ü: bentuk bibir 'u' (bulat, maju) sambil mengucapkan 'i'. Tidak ada di bahasa Indonesia, latih di depan cermin.",
+        "e bukan 'e' Indonesia: bibir lebar, lidah ke belakang, suara dari tenggorokan."
+      ],
+      "items": [
+        { "s": "a", "ex": ["八", "ba1"], "desc": "Seperti 'a' pada 'api'." },
+        { "s": "o", "ex": ["波", "bo1"], "desc": "Bibir bulat, mirip 'uo' singkat; biasanya setelah b p m f." },
+        { "s": "e", "ex": ["哥", "ge1"], "desc": "Bibir lebar, lidah ke belakang; mirip 'e' pepet dari tenggorokan." },
+        { "s": "i", "ex": ["你", "ni3"], "desc": "Seperti 'i' Indonesia (kecuali setelah zh ch sh r z c s)." },
+        { "s": "u", "ex": ["书", "shu1"], "desc": "Seperti 'u' Indonesia dengan bibir bulat maju." },
+        { "s": "ü", "ex": ["女", "nü3"], "desc": "Ucapkan 'i' dengan bibir dibulatkan seperti 'u'." },
+        { "s": "ai", "ex": ["爱", "ai4"], "desc": "Seperti 'ai' pada 'pandai'." },
+        { "s": "ei", "ex": ["黑", "hei1"], "desc": "Seperti 'ei' pada 'survei'." },
+        { "s": "ao", "ex": ["好", "hao3"], "desc": "Seperti 'au' pada 'pulau'." },
+        { "s": "ou", "ex": ["狗", "gou3"], "desc": "'o' meluncur ke 'u', seperti 'ow' pada 'low' (Inggris)." }
+      ]
+    },
+    {
+      "id": "p6-final2",
+      "kind": "finals",
+      "title": "Final 2: nasal, er, dan final berawalan i",
+      "minutes": 14,
+      "intro": [
+        "Final nasal berakhir -n (ujung lidah ke gusi atas) atau -ng (belakang lidah ke langit-langit, seperti 'ng' pada 'tangan'). Bedanya penting: an ≠ ang, en ≠ eng, in ≠ ing.",
+        "Final berawalan i meluncur dari 'i' ke vokal berikutnya."
+      ],
+      "tips": ["Tes cepat: -n berakhir dengan mulut tetap terbuka dan lidah menyentuh gusi; -ng berakhir dengan rahang rileks dan lidah belakang naik."],
+      "items": [
+        { "s": "an", "ex": ["三", "san1"], "partner": "ang", "desc": "Seperti 'an' pada 'makan'." },
+        { "s": "en", "ex": ["人", "ren2"], "partner": "eng", "desc": "'e' pepet + n, seperti 'en' pada 'bendera'." },
+        { "s": "ang", "ex": ["上", "shang4"], "partner": "an", "desc": "Seperti 'ang' pada 'tangan'." },
+        { "s": "eng", "ex": ["冷", "leng3"], "partner": "en", "desc": "'e' pepet + ng, seperti 'eng' pada 'lengkap'." },
+        { "s": "ong", "ex": ["中", "zhong1"], "desc": "Mirip 'ung' pada 'kampung'." },
+        { "s": "er", "ex": ["二", "er4"], "desc": "Ucapkan 'e' sambil melengkungkan lidah ke belakang." },
+        { "s": "ia", "ex": ["家", "jia1"], "desc": "'i' + 'a' cepat, seperti 'ya'." },
+        { "s": "ie", "ex": ["写", "xie3"], "desc": "Seperti 'ye' (e agak terbuka)." },
+        { "s": "iao", "ex": ["小", "xiao3"], "desc": "Seperti 'yau'." },
+        { "s": "iu", "ex": ["六", "liu4"], "desc": "Sebenarnya 'iou' (l-iou), 'o' ringan di tengah." },
+        { "s": "ian", "ex": ["天", "tian1"], "desc": "Dibaca 'yen' (a menjadi e pendek)." },
+        { "s": "in", "ex": ["心", "xin1"], "partner": "ing", "desc": "Seperti 'in' Indonesia." },
+        { "s": "iang", "ex": ["两", "liang3"], "desc": "Seperti 'yang'." },
+        { "s": "ing", "ex": ["请", "qing3"], "partner": "in", "desc": "Seperti 'ing' pada 'bising'." },
+        { "s": "iong", "ex": ["穷", "qiong2"], "desc": "'i' + 'ong', mirip 'yung'." }
+      ]
+    },
+    {
+      "id": "p7-final3",
+      "kind": "finals",
+      "title": "Final 3: berawalan u dan ü",
+      "minutes": 12,
+      "intro": [
+        "Final berawalan u meluncur dari bibir bulat 'u' ke vokal berikutnya (ua = wa). Final berawalan ü memakai bibir bulat 'ü' lalu bergeser."
+      ],
+      "tips": ["Tiga final disingkat setelah inisial: iou → iu, uei → ui, uen → un (liu, gui, chun). Tetap dibaca penuh: liu = l-iou."],
+      "items": [
+        { "s": "ua", "ex": ["花", "hua1"], "desc": "Seperti 'wa'." },
+        { "s": "uo", "ex": ["多", "duo1"], "desc": "Seperti 'wo' (bibir bulat)." },
+        { "s": "uai", "ex": ["快", "kuai4"], "desc": "Seperti 'wai'." },
+        { "s": "ui", "ex": ["对", "dui4"], "desc": "Sebenarnya 'uei' (d-uei), dibaca 'wei' pendek." },
+        { "s": "uan", "ex": ["关", "guan1"], "desc": "Seperti 'wan'." },
+        { "s": "un", "ex": ["春", "chun1"], "desc": "Sebenarnya 'uen', dibaca 'wen' pendek." },
+        { "s": "uang", "ex": ["床", "chuang2"], "desc": "Seperti 'wang'." },
+        { "s": "ueng", "ex": ["翁", "weng1"], "desc": "Seperti 'weng'; hanya ada tanpa inisial dan jarang." },
+        { "s": "üe", "ex": ["月", "yue4"], "desc": "'ü' lalu 'e'; bibir bulat lalu melebar." },
+        { "s": "üan", "ex": ["远", "yuan3"], "desc": "'ü' + 'an' (bibir bulat di awal)." },
+        { "s": "ün", "ex": ["云", "yun2"], "desc": "'ü' + 'n'." }
+      ]
+    },
+    {
+      "id": "p8-ejaan",
+      "kind": "rules",
+      "title": "Aturan ejaan dan penempatan tanda nada",
+      "minutes": 10,
+      "intro": [
+        "Pinyin punya beberapa aturan ejaan yang harus dihafal agar bisa membaca dan menulis tanpa ragu.",
+        "1) Tanpa inisial: i → y(i), u → w(u), ü → yu. Contoh: ia → ya, ing → ying, uo → wo, üe → yue.",
+        "2) Setelah j q x, ü ditulis u (tanpa dua titik): ju, qu, xu, juan, xue.",
+        "3) Tanda nada: letakkan di a; jika tidak ada a, di e; jika ada ou, di o; selain itu di vokal terakhir (iu → u, ui → i).",
+        "4) Apostrof memisahkan suku kata ambigu: xi'an (西安) beda dari xian (先)."
+      ],
+      "tips": ["Huruf i bertanda nada kehilangan titiknya: yī, nǐ."],
+      "rules": [
+        { "q": "Final 'i' tanpa inisial ditulis…", "a": "yi", "opts": ["yi", "i", "ji", "yii"], "why": "i tanpa inisial → yi (contoh: yī 一)." },
+        { "q": "Final 'in' tanpa inisial ditulis…", "a": "yin", "opts": ["yin", "in", "yinn", "jin"], "why": "in → yin (contoh: yīn 音)." },
+        { "q": "Final 'ing' tanpa inisial ditulis…", "a": "ying", "opts": ["ying", "ing", "yinng", "jing"], "why": "ing → ying." },
+        { "q": "Final 'ie' tanpa inisial ditulis…", "a": "ye", "opts": ["ye", "ie", "yie", "ji"], "why": "ie → ye (contoh: yě 也)." },
+        { "q": "Final 'iu' tanpa inisial ditulis…", "a": "you", "opts": ["you", "yiu", "iu", "yu"], "why": "iu tanpa inisial = iou → you (contoh: yǒu 有)." },
+        { "q": "Final 'u' tanpa inisial ditulis…", "a": "wu", "opts": ["wu", "u", "yu", "uw"], "why": "u → wu (contoh: wǔ 五)." },
+        { "q": "Final 'uo' tanpa inisial ditulis…", "a": "wo", "opts": ["wo", "uo", "wuo", "yo"], "why": "uo → wo (contoh: wǒ 我)." },
+        { "q": "Final 'ui' tanpa inisial ditulis…", "a": "wei", "opts": ["wei", "wui", "ui", "uei"], "why": "ui tanpa inisial = uei → wei (contoh: wèi 为)." },
+        { "q": "Final 'ü' tanpa inisial ditulis…", "a": "yu", "opts": ["yu", "ü", "wu", "yü"], "why": "ü → yu (contoh: yú 鱼)." },
+        { "q": "Final 'üe' tanpa inisial ditulis…", "a": "yue", "opts": ["yue", "üe", "yüe", "wue"], "why": "üe → yue (contoh: yuè 月)." },
+        { "q": "j + ü ditulis…", "a": "ju", "opts": ["ju", "jü", "jyu", "jiu"], "why": "Setelah j, q, x tanda ü cukup ditulis u: ju, qu, xu." },
+        { "q": "x + üe ditulis…", "a": "xue", "opts": ["xue", "xüe", "xie", "xwe"], "why": "xüe ditulis xue (contoh: xué 学)." },
+        { "q": "n + ü (女) ditulis…", "a": "nü", "opts": ["nü", "nu", "nyu", "niu"], "why": "Setelah n dan l, ü wajib ditulis ü karena nu dan nü berbeda (nǚ 女 vs nú 奴)." },
+        { "q": "l + iou (六) disingkat…", "a": "liu", "opts": ["liu", "liou", "lou", "lyu"], "why": "Setelah inisial iou → iu: liù 六." },
+        { "q": "g + uei (贵) disingkat…", "a": "gui", "opts": ["gui", "guei", "gei", "gwi"], "why": "Setelah inisial uei → ui: guì 贵." },
+        { "q": "ch + uen (春) disingkat…", "a": "chun", "opts": ["chun", "chuen", "chen", "chwn"], "why": "Setelah inisial uen → un: chūn 春." },
+        { "q": "Mana yang dibaca Xī'ān (西安, nama kota)?", "a": "xi'an", "opts": ["xi'an", "xian", "xia'n", "xin"], "why": "Apostrof dipakai agar tidak terbaca xian (先, 'lebih dulu')." }
+      ],
+      "marks": ["hao3", "liu2", "gui4", "dou1", "mei3", "xue2", "jiu3", "xiao4"]
+    },
+    {
+      "id": "p9-sandhi",
+      "kind": "sandhi",
+      "title": "Perubahan nada: 3+3, 不, 一",
+      "minutes": 12,
+      "intro": [
+        "Beberapa nada berubah saat berdampingan. Ini bukan pengecualian acak; ada tiga aturan pokok yang perlu dihafal.",
+        "1) 3 + 3 → 2 + 3. Nǐ hǎo dibaca ní hǎo. Tulisannya tetap nǐ hǎo.",
+        "2) 不 (bù) menjadi bú sebelum nada 4: bú shì, bú qù. Sebelum nada lain tetap bù: bù hǎo, bù chī.",
+        "3) 一 (yī): sendiri, urutan (dì-yī), atau di akhir tetap yī. Sebelum nada 4 menjadi yí (yí ge, yí yàng). Sebelum nada 1, 2, 3 menjadi yì (yì tiān, yì nián, yì qǐ)."
+      ],
+      "tips": ["Mesin TTS dan penutur asli membaca perubahan ini secara otomatis. Latih telinga: dengarkan, lalu ketik nada yang benar-benar terdengar."],
+      "items": [
+        { "hz": "你好", "base": "ni3 hao3", "surface": "ni2 hao3", "rule": "3+3: nada 3 pertama berubah jadi nada 2." },
+        { "hz": "很好", "base": "hen3 hao3", "surface": "hen2 hao3", "rule": "3+3 → 2+3." },
+        { "hz": "水果", "base": "shui3 guo3", "surface": "shui2 guo3", "rule": "3+3 → 2+3." },
+        { "hz": "手表", "base": "shou3 biao3", "surface": "shou2 biao3", "rule": "3+3 → 2+3." },
+        { "hz": "老板", "base": "lao3 ban3", "surface": "lao2 ban3", "rule": "3+3 → 2+3." },
+        { "hz": "不是", "base": "bu4 shi4", "surface": "bu2 shi4", "rule": "不 sebelum nada 4 → bú." },
+        { "hz": "不对", "base": "bu4 dui4", "surface": "bu2 dui4", "rule": "不 sebelum nada 4 → bú." },
+        { "hz": "不去", "base": "bu4 qu4", "surface": "bu2 qu4", "rule": "不 sebelum nada 4 → bú." },
+        { "hz": "不好", "base": "bu4 hao3", "surface": "bu4 hao3", "rule": "不 sebelum nada 3 tetap bù." },
+        { "hz": "不吃", "base": "bu4 chi1", "surface": "bu4 chi1", "rule": "不 sebelum nada 1 tetap bù." },
+        { "hz": "不来", "base": "bu4 lai2", "surface": "bu4 lai2", "rule": "不 sebelum nada 2 tetap bù." },
+        { "hz": "一个", "base": "yi1 ge4", "surface": "yi2 ge4", "alt": ["yi2 ge5"], "rule": "一 sebelum nada 4 (个 gè) → yí." },
+        { "hz": "一样", "base": "yi1 yang4", "surface": "yi2 yang4", "rule": "一 sebelum nada 4 → yí." },
+        { "hz": "一天", "base": "yi1 tian1", "surface": "yi4 tian1", "rule": "一 sebelum nada 1 → yì." },
+        { "hz": "一年", "base": "yi1 nian2", "surface": "yi4 nian2", "rule": "一 sebelum nada 2 → yì." },
+        { "hz": "一起", "base": "yi1 qi3", "surface": "yi4 qi3", "rule": "一 sebelum nada 3 → yì." }
+      ]
+    }
+  ]
+}

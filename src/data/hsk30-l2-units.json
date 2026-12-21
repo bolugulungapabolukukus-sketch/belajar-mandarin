@@ -1,0 +1,763 @@
+{
+ "level": 2,
+ "source": "HSK 3.0 (standar 2021) level 2 — daftar kata dari tabel resmi; arti Indonesia, catatan, dan contoh kalimat ditulis sendiri",
+ "units": [
+  {
+   "id": "h2-u01",
+   "title": "Arah dan lokasi",
+   "minutes": 12,
+   "notes": [
+    "Kata lokasi + 面/边 diletakkan setelah benda: 桌子上面, 学校旁边, 家里面. 左边 = sisi kiri, 右边 = sisi kanan.",
+    "Pola: tempat/benda + 在 + lokasi, atau 在 + lokasi + ada benda: 学校在医院旁边; 桌子上有一本书."
+   ],
+   "words": [
+    "上面",
+    "下面",
+    "里面",
+    "外面",
+    "旁边",
+    "左",
+    "右",
+    "左边",
+    "右边",
+    "前面",
+    "后面"
+   ],
+   "examples": [
+    {
+     "hanzi": "商店在学校旁边。",
+     "pinyin": "shang1 dian4 zai4 xue2 xiao4 pang2 bian1",
+     "arti": "Toko ada di samping sekolah."
+    },
+    {
+     "hanzi": "书在桌子上面。",
+     "pinyin": "shu1 zai4 zhuo1 zi5 shang4 mian4",
+     "arti": "Buku ada di atas meja."
+    },
+    {
+     "hanzi": "医院在左边，学校在右边。",
+     "pinyin": "yi1 yuan4 zai4 zuo3 bian5 xue2 xiao4 zai4 you4 bian5",
+     "arti": "Rumah sakit di sisi kiri, sekolah di sisi kanan."
+    }
+   ]
+  },
+  {
+   "id": "h2-u02",
+   "title": "Gerak masuk dan keluar",
+   "minutes": 12,
+   "notes": [
+    "出/进 + 来/去: 来 = menuju pembicara, 去 = menjauhi pembicara. 进来 = masuk ke sini, 进去 = masuk ke sana.",
+    "Kata kerja gerak ini ditaruh di akhir: 他走出去了; objek tempat ditaruh di tengah: 他进教室来了."
+   ],
+   "words": [
+    "出",
+    "进",
+    "回来",
+    "回去",
+    "出来",
+    "出去",
+    "进来",
+    "进去",
+    "上来",
+    "上去"
+   ],
+   "examples": [
+    {
+     "hanzi": "请进来！",
+     "pinyin": "qing3 jin4 lai2",
+     "arti": "Silakan masuk!"
+    },
+    {
+     "hanzi": "你什么时候回来？",
+     "pinyin": "ni3 shen2 me5 shi2 hou5 hui2 lai2",
+     "arti": "Kapan kamu kembali?"
+    },
+    {
+     "hanzi": "他出去了，不在家。",
+     "pinyin": "ta1 chu1 qu4 le5 bu2 zai4 jia1",
+     "arti": "Dia keluar, tidak di rumah."
+    }
+   ]
+  },
+  {
+   "id": "h2-u03",
+   "title": "Berjalan dan arah gerak",
+   "minutes": 12,
+   "notes": [
+    "下来/下去 (turun), 过来/过去 (menyeberang/mendekat), 起来 (bangun, naik) mengikuti pola 来/去. 往 + arah + kata kerja: 往前走 (jalan ke depan).",
+    "走路 = berjalan kaki; 跑步 = joging."
+   ],
+   "words": [
+    "下来",
+    "下去",
+    "过来",
+    "过去",
+    "起来",
+    "过",
+    "往",
+    "走",
+    "走路",
+    "跑",
+    "跑步"
+   ],
+   "examples": [
+    {
+     "hanzi": "你下来吧！",
+     "pinyin": "ni3 xia4 lai2 ba5",
+     "arti": "Turunlah ke sini!"
+    },
+    {
+     "hanzi": "他每天早上跑步。",
+     "pinyin": "ta1 mei3 tian1 zao3 shang5 pao3 bu4",
+     "arti": "Dia joging setiap pagi."
+    },
+    {
+     "hanzi": "我们走路去学校。",
+     "pinyin": "wo3 men5 zou3 lu4 qu4 xue2 xiao4",
+     "arti": "Kami berjalan kaki ke sekolah."
+    }
+   ]
+  },
+  {
+   "id": "h2-u04",
+   "title": "Transportasi",
+   "minutes": 12,
+   "notes": [
+    "坐 + kendaraan: 坐地铁, 坐公交车. 打车 = naik taksi (memesan/memanggil). 离 = berjarak dari: 学校离家很近.",
+    "路上 = di jalan; 车站 = halte/stasiun; 机场 = bandara; 机票 = tiket pesawat."
+   ],
+   "words": [
+    "车站",
+    "地铁",
+    "公交车",
+    "机场",
+    "机票",
+    "打车",
+    "路",
+    "路上",
+    "站",
+    "酒店"
+   ],
+   "examples": [
+    {
+     "hanzi": "我坐地铁去公司。",
+     "pinyin": "wo3 zuo4 di4 tie3 qu4 gong1 si1",
+     "arti": "Saya naik MRT ke kantor."
+    },
+    {
+     "hanzi": "你在路上吗？",
+     "pinyin": "ni3 zai4 lu4 shang5 ma5",
+     "arti": "Apakah kamu di jalan?"
+    },
+    {
+     "hanzi": "我想买机票。",
+     "pinyin": "wo3 xiang3 mai3 ji1 piao4",
+     "arti": "Saya ingin membeli tiket pesawat."
+    }
+   ]
+  },
+  {
+   "id": "h2-u05",
+   "title": "Tempat umum",
+   "minutes": 12,
+   "notes": [
+    "楼 = gedung/lantai: 三楼 (lantai tiga). 门口 = pintu masuk. 洗手间 = toilet.",
+    "在 + tempat + kata kerja: 我在商场买衣服; 我在药店买药."
+   ],
+   "words": [
+    "教室",
+    "楼",
+    "商场",
+    "药店",
+    "门",
+    "门口",
+    "洗手间",
+    "高中",
+    "外国",
+    "饭馆"
+   ],
+   "examples": [
+    {
+     "hanzi": "教室在三楼。",
+     "pinyin": "jiao4 shi4 zai4 san1 lou2",
+     "arti": "Ruang kelas ada di lantai tiga."
+    },
+    {
+     "hanzi": "请问，洗手间在哪儿？",
+     "pinyin": "qing3 wen4 xi3 shou3 jian1 zai4 na3 er5",
+     "arti": "Permisi, di mana toilet?"
+    },
+    {
+     "hanzi": "我在门口等你。",
+     "pinyin": "wo3 zai4 men2 kou3 deng3 ni3",
+     "arti": "Saya menunggumu di pintu masuk."
+    }
+   ]
+  },
+  {
+   "id": "h2-u06",
+   "title": "Barang sehari-hari",
+   "minutes": 12,
+   "notes": [
+    "Penggolong: 一本书, 一支笔 (笔 = pen), 一张票 (张 dipelajari kemudian), 一个书包, 一条裤子 (条 untuk benda panjang).",
+    "门票 = tiket masuk; 机票 = tiket pesawat; 票 = tiket (umum)."
+   ],
+   "words": [
+    "本子",
+    "笔",
+    "书包",
+    "手表",
+    "裤子",
+    "球",
+    "床",
+    "药",
+    "票",
+    "门票"
+   ],
+   "examples": [
+    {
+     "hanzi": "我的书包里有本子和笔。",
+     "pinyin": "wo3 de5 shu1 bao1 li3 you3 ben3 zi5 he2 bi3",
+     "arti": "Di dalam tas sekolahku ada buku tulis dan pena."
+    },
+    {
+     "hanzi": "他买了一条新裤子。",
+     "pinyin": "ta1 mai3 le5 yi4 tiao2 xin1 ku4 zi5",
+     "arti": "Dia membeli celana baru."
+    },
+    {
+     "hanzi": "你有药吗？",
+     "pinyin": "ni3 you3 yao4 ma5",
+     "arti": "Apakah kamu punya obat?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u07",
+   "title": "Warna dan minuman",
+   "minutes": 12,
+   "notes": [
+    "颜色 = warna. Warna + 色: 红色 (merah), 白色 (putih), 黑色 (hitam), 绿色 (hijau). 的 menghubungkan: 红色的衣服.",
+    "红茶 (teh hitam, “teh merah”), 绿茶 (teh hijau), 奶茶 (teh susu), 咖啡 (kopi)."
+   ],
+   "words": [
+    "颜色",
+    "红色",
+    "白色",
+    "黑色",
+    "绿色",
+    "红茶",
+    "绿茶",
+    "奶茶",
+    "咖啡",
+    "肉"
+   ],
+   "examples": [
+    {
+     "hanzi": "你喜欢什么颜色？",
+     "pinyin": "ni3 xi3 huan5 shen2 me5 yan2 se4",
+     "arti": "Kamu suka warna apa?"
+    },
+    {
+     "hanzi": "我想喝一杯奶茶。",
+     "pinyin": "wo3 xiang3 he1 yi4 bei1 nai3 cha2",
+     "arti": "Saya ingin minum segelas teh susu."
+    },
+    {
+     "hanzi": "他穿黑色的衣服。",
+     "pinyin": "ta1 chuan1 hei1 se4 de5 yi1 fu5",
+     "arti": "Dia memakai pakaian hitam."
+    }
+   ]
+  },
+  {
+   "id": "h2-u08",
+   "title": "Olahraga dan hobi",
+   "minutes": 12,
+   "notes": [
+    "打 + olahraga bola tangan/raket: 打篮球. 踢 + sepak bola: 踢足球. 游泳 = berenang, 跳舞 = menari.",
+    "爱好 = hobi: 你的爱好是什么？ 画 = menggambar (kata kerja) / lukisan."
+   ],
+   "words": [
+    "爱好",
+    "运动",
+    "篮球",
+    "足球",
+    "踢",
+    "打",
+    "跳舞",
+    "游泳",
+    "游",
+    "画"
+   ],
+   "examples": [
+    {
+     "hanzi": "你的爱好是什么？",
+     "pinyin": "ni3 de5 ai4 hao4 shi4 shen2 me5",
+     "arti": "Apa hobimu?"
+    },
+    {
+     "hanzi": "我喜欢踢足球，他喜欢打篮球。",
+     "pinyin": "wo3 xi3 huan5 ti1 zu2 qiu2 ta1 xi3 huan5 da3 lan2 qiu2",
+     "arti": "Saya suka main sepak bola, dia suka main basket."
+    },
+    {
+     "hanzi": "她很会跳舞。",
+     "pinyin": "ta1 hen3 hui4 tiao4 wu3",
+     "arti": "Dia pandai menari."
+    }
+   ]
+  },
+  {
+   "id": "h2-u09",
+   "title": "Belajar dan ujian",
+   "minutes": 12,
+   "notes": [
+    "考试 = ujian; 考 = mengikuti ujian: 我明天考试. 开学 = awal semester.",
+    "网上 = di internet; 上网 = berselancar online. 旅游 = bepergian wisata. 出国 = pergi ke luar negeri."
+   ],
+   "words": [
+    "旅游",
+    "上网",
+    "网上",
+    "开学",
+    "考试",
+    "考",
+    "题",
+    "词",
+    "班",
+    "出国"
+   ],
+   "examples": [
+    {
+     "hanzi": "明天我们考试。",
+     "pinyin": "ming2 tian1 wo3 men5 kao3 shi4",
+     "arti": "Besok kami ujian."
+    },
+    {
+     "hanzi": "我在网上学习汉语。",
+     "pinyin": "wo3 zai4 wang3 shang5 xue2 xi2 han4 yu3",
+     "arti": "Saya belajar bahasa Mandarin secara online."
+    },
+    {
+     "hanzi": "这个词是什么意思？",
+     "pinyin": "zhe4 ge5 ci2 shi4 shen2 me5 yi4 si5",
+     "arti": "Apa arti kata ini?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u10",
+   "title": "Keluarga besar dan nama",
+   "minutes": 12,
+   "notes": [
+    "爷爷 (kakek dari ayah), 奶奶 (nenek dari ayah), 妻子 (istri), 丈夫 (suami). 孩 dalam 男孩儿/女孩儿/小孩儿.",
+    "Nama: 我姓李，叫李明. 姓 = marga; 姓名 = nama lengkap. 自己 = diri sendiri."
+   ],
+   "words": [
+    "爷爷",
+    "奶奶",
+    "妻子",
+    "丈夫",
+    "男孩儿",
+    "女孩儿",
+    "小孩儿",
+    "姓",
+    "姓名",
+    "自己"
+   ],
+   "examples": [
+    {
+     "hanzi": "我姓王，叫王明。",
+     "pinyin": "wo3 xing4 wang2 jiao4 wang2 ming2",
+     "arti": "Marga saya Wang, nama saya Wang Ming."
+    },
+    {
+     "hanzi": "爷爷和奶奶住在北京。",
+     "pinyin": "ye2 ye5 he2 nai3 nai5 zhu4 zai4 bei3 jing1",
+     "arti": "Kakek dan nenek tinggal di Beijing."
+    },
+    {
+     "hanzi": "我自己去学校。",
+     "pinyin": "wo3 zi4 ji3 qu4 xue2 xiao4",
+     "arti": "Saya pergi ke sekolah sendiri."
+    }
+   ]
+  },
+  {
+   "id": "h2-u11",
+   "title": "Tubuh dan keadaan",
+   "minutes": 12,
+   "notes": [
+    "身体 = tubuh/kesehatan: 身体好吗？ 疼 = sakit (nyeri): 我头疼. 舒服 = nyaman/sehat: 不舒服.",
+    "高 = tinggi; 个子 = tinggi badan: 他个子很高. 累 = lelah."
+   ],
+   "words": [
+    "身体",
+    "手",
+    "头",
+    "眼睛",
+    "高",
+    "个子",
+    "疼",
+    "舒服",
+    "累",
+    "花"
+   ],
+   "examples": [
+    {
+     "hanzi": "我头疼，身体不舒服。",
+     "pinyin": "wo3 tou2 teng2 shen1 ti3 bu4 shu1 fu5",
+     "arti": "Kepala saya sakit, badan tidak enak."
+    },
+    {
+     "hanzi": "他个子很高。",
+     "pinyin": "ta1 ge4 zi5 hen3 gao1",
+     "arti": "Tinggi badannya tinggi sekali."
+    },
+    {
+     "hanzi": "我很累，想休息。",
+     "pinyin": "wo3 hen3 lei4 xiang3 xiu1 xi5",
+     "arti": "Saya sangat lelah, ingin istirahat."
+    }
+   ]
+  },
+  {
+   "id": "h2-u12",
+   "title": "Sebab-akibat dan kontras",
+   "minutes": 12,
+   "notes": [
+    "因为…所以…: 因为下雨，所以我不去 (karena…, maka…). 虽然…但是…: 虽然很累，但是很高兴.",
+    "还是 = atau (dalam pertanyaan pilihan): 你喝茶还是咖啡？ 就 = langsung/lalu: 我一到家就睡觉."
+   ],
+   "words": [
+    "因为",
+    "所以",
+    "虽然",
+    "但",
+    "但是",
+    "还是",
+    "可能",
+    "就",
+    "已经",
+    "经常"
+   ],
+   "examples": [
+    {
+     "hanzi": "因为下雨，所以我不去。",
+     "pinyin": "yin1 wei4 xia4 yu3 suo3 yi3 wo3 bu2 qu4",
+     "arti": "Karena hujan, jadi saya tidak pergi."
+    },
+    {
+     "hanzi": "虽然很忙，但是他很高兴。",
+     "pinyin": "sui1 ran2 hen3 mang2 dan4 shi4 ta1 hen3 gao1 xing4",
+     "arti": "Walau sibuk, tetapi dia senang."
+    },
+    {
+     "hanzi": "你喝茶还是喝咖啡？",
+     "pinyin": "ni3 he1 cha2 hai2 shi5 he1 ka1 fei1",
+     "arti": "Kamu minum teh atau kopi?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u13",
+   "title": "Kata keterangan penting",
+   "minutes": 12,
+   "notes": [
+    "一起 + kata kerja = bersama-sama: 我们一起去. 最 + sifat = paling: 最好. 每 + penggolong: 每天, 每个人.",
+    "别 + kata kerja = jangan: 别说话. 快要…了 = hampir…: 快要下雨了. 正 = tepat/sedang; 着 = penanda keadaan berlangsung."
+   ],
+   "words": [
+    "一起",
+    "最",
+    "别",
+    "每",
+    "快要",
+    "正",
+    "着",
+    "得",
+    "地",
+    "啊"
+   ],
+   "examples": [
+    {
+     "hanzi": "我们一起去吧！",
+     "pinyin": "wo3 men5 yi4 qi3 qu4 ba5",
+     "arti": "Ayo kita pergi bersama!"
+    },
+    {
+     "hanzi": "每天我都最早到学校。",
+     "pinyin": "mei3 tian1 wo3 dou1 zui4 zao3 dao4 xue2 xiao4",
+     "arti": "Setiap hari saya tiba paling awal di sekolah."
+    },
+    {
+     "hanzi": "别说话，他在睡觉。",
+     "pinyin": "bie2 shuo1 hua4 ta1 zai4 shui4 jiao4",
+     "arti": "Jangan berbicara, dia sedang tidur."
+    }
+   ]
+  },
+  {
+   "id": "h2-u14",
+   "title": "Sifat dan perbandingan",
+   "minutes": 12,
+   "notes": [
+    "长 (panjang), 远 (jauh), 近 (dekat), 快/慢 (cepat/lambat), 坏 (rusak/buruk), 错 (salah), 不错 (lumayan bagus).",
+    "快乐 dipakai pada ucapan: 生日快乐 (selamat ulang tahun), 新年快乐."
+   ],
+   "words": [
+    "长",
+    "远",
+    "近",
+    "快",
+    "慢",
+    "快乐",
+    "不错",
+    "坏",
+    "错"
+   ],
+   "examples": [
+    {
+     "hanzi": "学校离我家很近。",
+     "pinyin": "xue2 xiao4 li2 wo3 jia1 hen3 jin4",
+     "arti": "Sekolah dekat dari rumah saya."
+    },
+    {
+     "hanzi": "他走得很慢。",
+     "pinyin": "ta1 zou3 de5 hen3 man4",
+     "arti": "Dia berjalan sangat lambat."
+    },
+    {
+     "hanzi": "这个字写错了。",
+     "pinyin": "zhe4 ge5 zi4 xie3 cuo4 le5",
+     "arti": "Aksara ini salah tulis."
+    }
+   ]
+  },
+  {
+   "id": "h2-u15",
+   "title": "Membantu dan memberi",
+   "minutes": 12,
+   "notes": [
+    "帮 / 帮忙 = membantu: 你能帮我吗？ 送 = memberi (hadiah) / mengantar. 告诉 = memberi tahu: 告诉我.",
+    "让 = membiarkan/menyuruh: 妈妈让我早睡. 等 = menunggu; 拿 = mengambil; 洗 = mencuci."
+   ],
+   "words": [
+    "帮",
+    "帮忙",
+    "送",
+    "告诉",
+    "教",
+    "介绍",
+    "让",
+    "拿",
+    "等",
+    "洗"
+   ],
+   "examples": [
+    {
+     "hanzi": "你能帮我吗？",
+     "pinyin": "ni3 neng2 bang1 wo3 ma5",
+     "arti": "Bisakah kamu membantuku?"
+    },
+    {
+     "hanzi": "请你介绍一下自己。",
+     "pinyin": "qing3 ni3 jie4 shao4 yi2 xia4 zi4 ji3",
+     "arti": "Silakan perkenalkan dirimu sebentar."
+    },
+    {
+     "hanzi": "妈妈让我洗手。",
+     "pinyin": "ma1 ma5 rang4 wo3 xi3 shou3",
+     "arti": "Ibu menyuruh saya mencuci tangan."
+    }
+   ]
+  },
+  {
+   "id": "h2-u16",
+   "title": "Pikiran dan awal-akhir",
+   "minutes": 12,
+   "notes": [
+    "懂 = mengerti; 记得 = ingat; 忘 = lupa; 希望 = berharap. 开始 = mulai; 完 = selesai (sebagai pelengkap): 吃完, 写完.",
+    "打开 = membuka (pintu/komputer). 准备 = bersiap. 笑 = tertawa/tersenyum. 动 = bergerak."
+   ],
+   "words": [
+    "懂",
+    "记得",
+    "忘",
+    "希望",
+    "笑",
+    "准备",
+    "开始",
+    "完",
+    "打开",
+    "动"
+   ],
+   "examples": [
+    {
+     "hanzi": "我不懂这个问题。",
+     "pinyin": "wo3 bu4 dong3 zhe4 ge5 wen4 ti2",
+     "arti": "Saya tidak mengerti pertanyaan ini."
+    },
+    {
+     "hanzi": "你记得他的名字吗？",
+     "pinyin": "ni3 ji4 de5 ta1 de5 ming2 zi5 ma5",
+     "arti": "Apakah kamu ingat namanya?"
+    },
+    {
+     "hanzi": "我们几点开始？",
+     "pinyin": "wo3 men5 ji3 dian3 kai1 shi3",
+     "arti": "Jam berapa kita mulai?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u17",
+   "title": "Waktu dan frekuensi",
+   "minutes": 12,
+   "notes": [
+    "生日 = ulang tahun, 过年 = merayakan Tahun Baru, 周 = pekan (一周, 每周). 次 = kali: 一次, 两次.",
+    "时 = saat/waktu; 小时候 = waktu kecil; 从小 = sejak kecil. 有时候 = kadang-kadang; 一会儿 = sebentar."
+   ],
+   "words": [
+    "生日",
+    "过年",
+    "周",
+    "时",
+    "小时候",
+    "从小",
+    "一会儿",
+    "有时候",
+    "次",
+    "万"
+   ],
+   "examples": [
+    {
+     "hanzi": "我的生日是五月五号。",
+     "pinyin": "wo3 de5 sheng1 ri4 shi4 wu3 yue4 wu3 hao4",
+     "arti": "Ulang tahun saya tanggal lima Mei."
+    },
+    {
+     "hanzi": "我小时候住在中国。",
+     "pinyin": "wo3 xiao3 shi2 hou5 zhu4 zai4 zhong1 guo2",
+     "arti": "Waktu kecil saya tinggal di Tiongkok."
+    },
+    {
+     "hanzi": "他有时候看电影。",
+     "pinyin": "ta1 you3 shi2 hou5 kan4 dian4 ying3",
+     "arti": "Kadang-kadang dia menonton film."
+    }
+   ]
+  },
+  {
+   "id": "h2-u18",
+   "title": "Kata depan dan penunjuk",
+   "minutes": 12,
+   "notes": [
+    "从 + asal + 到 + tujuan: 从家到学校. 跟 = dengan/bersama: 我跟他一起去. 比 = daripada: 他比我高.",
+    "那么/这么 + sifat = “begitu/sekian”; 这样/那样 = dengan cara ini/itu. 为什么 = mengapa. 位 = penggolong hormat untuk orang."
+   ],
+   "words": [
+    "从",
+    "跟",
+    "比",
+    "离",
+    "为什么",
+    "那么",
+    "那样",
+    "这么",
+    "这样",
+    "位"
+   ],
+   "examples": [
+    {
+     "hanzi": "从我家到学校很近。",
+     "pinyin": "cong2 wo3 jia1 dao4 xue2 xiao4 hen3 jin4",
+     "arti": "Dari rumah saya ke sekolah dekat."
+    },
+    {
+     "hanzi": "他比我高。",
+     "pinyin": "ta1 bi3 wo3 gao1",
+     "arti": "Dia lebih tinggi daripada saya."
+    },
+    {
+     "hanzi": "你为什么不去？",
+     "pinyin": "ni3 wei4 shen2 me5 bu2 qu4",
+     "arti": "Mengapa kamu tidak pergi?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u19",
+   "title": "Makna, urusan, bentuk",
+   "minutes": 12,
+   "notes": [
+    "意思 = arti: 这是什么意思？ 有意思 = menarik, 没意思 = membosankan. 不好意思 = maaf / sungkan.",
+    "事情 = urusan/hal. 名 = nama. 面 = wajah/mi. 包 = tas, membungkus. 间 dan 条 adalah penggolong: 一间房间, 一条路."
+   ],
+   "words": [
+    "不好意思",
+    "没意思",
+    "有意思",
+    "意思",
+    "事情",
+    "名",
+    "面",
+    "包",
+    "间",
+    "条"
+   ],
+   "examples": [
+    {
+     "hanzi": "这个电影很有意思。",
+     "pinyin": "zhe4 ge5 dian4 ying3 hen3 you3 yi4 si5",
+     "arti": "Film ini menarik."
+    },
+    {
+     "hanzi": "不好意思，我来晚了。",
+     "pinyin": "bu4 hao3 yi4 si5 wo3 lai2 wan3 le5",
+     "arti": "Maaf, saya datang terlambat."
+    },
+    {
+     "hanzi": "这是什么意思？",
+     "pinyin": "zhe4 shi4 shen2 me5 yi4 si5",
+     "arti": "Apa artinya ini?"
+    }
+   ]
+  },
+  {
+   "id": "h2-u20",
+   "title": "Alam dan cuaca",
+   "minutes": 12,
+   "notes": [
+    "晴 = cerah, 阴 = mendung: 今天是晴天. 飞 = terbang: 飞机. 出门 = keluar rumah.",
+    "花 punya dua makna: bunga (kata benda) dan menghabiskan uang/waktu (kata kerja); yang kedua dipelajari dalam konteks: 花钱."
+   ],
+   "words": [
+    "鱼",
+    "鸟",
+    "晴",
+    "阴",
+    "飞",
+    "出门"
+   ],
+   "examples": [
+    {
+     "hanzi": "今天天气很晴。",
+     "pinyin": "jin1 tian1 tian1 qi4 hen3 qing2",
+     "arti": "Cuaca hari ini sangat cerah."
+    },
+    {
+     "hanzi": "小鸟在飞。",
+     "pinyin": "xiao3 niao3 zai4 fei1",
+     "arti": "Burung kecil sedang terbang."
+    },
+    {
+     "hanzi": "我想吃鱼和肉。",
+     "pinyin": "wo3 xiang3 chi1 yu2 he2 rou4",
+     "arti": "Saya ingin makan ikan dan daging."
+    }
+   ]
+  }
+ ]
+}

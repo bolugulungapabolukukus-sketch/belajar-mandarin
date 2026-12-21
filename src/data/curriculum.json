@@ -1,0 +1,70 @@
+{
+  "startDate": "2026-12-28",
+  "endDate": "2027-02-07",
+  "blocks": [
+    {
+      "id": "pinyin",
+      "phase": 1,
+      "title": "Pinyin & nada",
+      "weeks": "Minggu 1",
+      "startOffset": 0,
+      "endOffset": 7,
+      "source": "pinyin",
+      "available": true
+    },
+    {
+      "id": "hsk1",
+      "phase": 1,
+      "title": "HSK 3.0 level 1 — 300 kosakata",
+      "weeks": "Minggu 2–4",
+      "startOffset": 8,
+      "endOffset": 27,
+      "source": "hsk1",
+      "available": true,
+      "detail": "30 unit: sapaan, angka, waktu, keluarga, kata kerja harian, sifat"
+    },
+    {
+      "id": "hsk2",
+      "phase": 1,
+      "title": "HSK 3.0 level 2 — 197 kosakata tambahan",
+      "weeks": "Minggu 5–6",
+      "startOffset": 28,
+      "endOffset": 41,
+      "source": "hsk2",
+      "available": true,
+      "detail": "20 unit: arah, transportasi, hobi, kata hubung, kalimat majemuk sederhana"
+    }
+  ],
+  "roadmap": [
+    {
+      "phase": 2,
+      "title": "HSK 3",
+      "detail": "Semester, 4–6 jam/minggu"
+    },
+    {
+      "phase": 3,
+      "title": "HSK 4 + HSKK Dasar",
+      "detail": "Kosakata menengah dan ujian bicara dasar"
+    },
+    {
+      "phase": 4,
+      "title": "HSKK Menengah",
+      "detail": "Berbicara lebih panjang dan spontan"
+    },
+    {
+      "phase": 5,
+      "title": "HSK 5",
+      "detail": "Bacaan dan tulisan tingkat lanjut"
+    },
+    {
+      "phase": 6,
+      "title": "BCT",
+      "detail": "Mandarin untuk bisnis"
+    },
+    {
+      "phase": 7,
+      "title": "TOCFL (opsional)",
+      "detail": "Karakter tradisional untuk Taiwan"
+    }
+  ]
+}

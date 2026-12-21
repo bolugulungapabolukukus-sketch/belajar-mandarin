@@ -1,0 +1,7006 @@
+{
+"keterangan": "Daftar kata HSK 3.0 (standar 2021) level 1-3, kumulatif 1000 kata. Hanya hanzi, pinyin, kelas kata, dan level; arti Indonesia belum ditulis. Dipakai sebagai referensi verifikasi dan bahan Fase 2.",
+"jumlah": 1000,
+"words": [
+{
+"hanzi": "爱",
+"pinyin": "ài",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "吧",
+"pinyin": "ba",
+"kelas": "助",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "八",
+"pinyin": "bā",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "爸爸",
+"pinyin": "bàba",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "百",
+"pinyin": "bǎi",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "白天",
+"pinyin": "báitiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "半",
+"pinyin": "bàn",
+"kelas": "数、（副）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "包子",
+"pinyin": "bāozi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "杯子",
+"pinyin": "bēizi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "本",
+"pinyin": "běn",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "边",
+"pinyin": "biān",
+"kelas": "名、后缀",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "病",
+"pinyin": "bìng",
+"kelas": "名、动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "不",
+"pinyin": "bù",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "不客气",
+"pinyin": "bú kèqi",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "不要",
+"pinyin": "búyào",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "菜",
+"pinyin": "cài",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "茶",
+"pinyin": "chá",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "唱",
+"pinyin": "chàng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "超市",
+"pinyin": "chāoshì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "车",
+"pinyin": "chē",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "吃",
+"pinyin": "chī",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "穿",
+"pinyin": "chuān",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "出租车",
+"pinyin": "chūzūchē",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "大",
+"pinyin": "dà",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "打电话",
+"pinyin": "dǎ diànhuà",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "大家",
+"pinyin": "dàjiā",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "到",
+"pinyin": "dào",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "大学",
+"pinyin": "dàxué",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "大学生",
+"pinyin": "dàxuéshēng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "的",
+"pinyin": "de",
+"kelas": "助",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "第",
+"pinyin": "dì",
+"kelas": "前缀",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "店",
+"pinyin": "diàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "点",
+"pinyin": "diǎn",
+"kelas": "量、（名）",
+"level": 1,
+"level_raw": "1（3）"
+},
+{
+"hanzi": "电话",
+"pinyin": "diànhuà",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "电脑",
+"pinyin": "diànnǎo",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "电视",
+"pinyin": "diànshì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "电影",
+"pinyin": "diànyǐng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "电影院",
+"pinyin": "diànyǐngyuàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "弟弟",
+"pinyin": "dìdi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "东西",
+"pinyin": "dōngxi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "都",
+"pinyin": "dōu",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "读",
+"pinyin": "dú",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "对",
+"pinyin": "duì",
+"kelas": "形、介、 （动、量）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "对不起",
+"pinyin": "duìbuqǐ",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "多",
+"pinyin": "duō",
+"kelas": "形、代、 （动、数、",
+"level": 1,
+"level_raw": "1（2）"
+},
+{
+"hanzi": "多少",
+"pinyin": "duōshao",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "读书",
+"pinyin": "dúshū",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "二",
+"pinyin": "èr",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "儿子",
+"pinyin": "érzi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "饭",
+"pinyin": "fàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "饭店",
+"pinyin": "fàndiàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "房间",
+"pinyin": "fángjiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "非常",
+"pinyin": "fēicháng",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "飞机",
+"pinyin": "fēijī",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "分",
+"pinyin": "fēn",
+"kelas": "量、（动、 名）",
+"level": 1,
+"level_raw": "1（3）"
+},
+{
+"hanzi": "分钟",
+"pinyin": "fēnzhōng",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "高兴",
+"pinyin": "gāoxìng",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "个",
+"pinyin": "gè",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "歌",
+"pinyin": "gē",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "哥哥",
+"pinyin": "gēge",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "给",
+"pinyin": "gěi",
+"kelas": "动、（介）",
+"level": 1,
+"level_raw": "1（2）"
+},
+{
+"hanzi": "公司",
+"pinyin": "gōngsī",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "工作",
+"pinyin": "gōngzuò",
+"kelas": "动、名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "狗",
+"pinyin": "gǒu",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "贵",
+"pinyin": "guì",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "国",
+"pinyin": "guó",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "还",
+"pinyin": "hái",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "孩子",
+"pinyin": "háizi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "汉语",
+"pinyin": "Hànyǔ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "汉字",
+"pinyin": "Hànzì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "号",
+"pinyin": "hào",
+"kelas": "名、量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "好",
+"pinyin": "hǎo",
+"kelas": "形、（副）、 （动）",
+"level": 1,
+"level_raw": "1（2）（4）"
+},
+{
+"hanzi": "好吃",
+"pinyin": "hǎochī",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "好看",
+"pinyin": "hǎokàn",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "好听",
+"pinyin": "hǎotīng",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "好玩儿",
+"pinyin": "hǎowánr",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "和",
+"pinyin": "hé",
+"kelas": "介、连",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "喝",
+"pinyin": "hē",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "很",
+"pinyin": "hěn",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "后",
+"pinyin": "hòu",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "回",
+"pinyin": "huí",
+"kelas": "动、（量）",
+"level": 1,
+"level_raw": "1（3）"
+},
+{
+"hanzi": "会",
+"pinyin": "huì",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "火车",
+"pinyin": "huǒchē",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "几",
+"pinyin": "jǐ",
+"kelas": "代、数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "家",
+"pinyin": "jiā",
+"kelas": "名、量、（后 缀）",
+"level": 1,
+"level_raw": "1（3）"
+},
+{
+"hanzi": "见",
+"pinyin": "jiàn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "件",
+"pinyin": "jiàn",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "叫",
+"pinyin": "jiào",
+"kelas": "动、（介）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "饺子",
+"pinyin": "jiǎozi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "家人",
+"pinyin": "jiārén",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "鸡蛋",
+"pinyin": "jīdàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "姐姐",
+"pinyin": "jiějie",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "今年",
+"pinyin": "jīnnián",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "今天",
+"pinyin": "jīntiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "九",
+"pinyin": "jiǔ",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "觉得",
+"pinyin": "juéde",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "开",
+"pinyin": "kāi",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "开车",
+"pinyin": "kāichē",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "看",
+"pinyin": "kàn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "看病",
+"pinyin": "kànbìng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "看见",
+"pinyin": "kànjiàn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "课",
+"pinyin": "kè",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "可以",
+"pinyin": "kěyǐ",
+"kelas": "动、形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "口",
+"pinyin": "kǒu",
+"kelas": "名、量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "块",
+"pinyin": "kuài",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "来",
+"pinyin": "lái",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "老师",
+"pinyin": "lǎoshī",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "了",
+"pinyin": "le",
+"kelas": "助",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "冷",
+"pinyin": "lěng",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "里",
+"pinyin": "lǐ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "两",
+"pinyin": "liǎng",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "零",
+"pinyin": "líng",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "六",
+"pinyin": "liù",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "吗",
+"pinyin": "ma",
+"kelas": "助",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "卖",
+"pinyin": "mài",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "买",
+"pinyin": "mǎi",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "妈妈",
+"pinyin": "māma",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "忙",
+"pinyin": "máng",
+"kelas": "形、动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "猫",
+"pinyin": "māo",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "没关系",
+"pinyin": "méi guānxi",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "妹妹",
+"pinyin": "mèimei",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "没事",
+"pinyin": "méishì",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "没（有）",
+"pinyin": "méi(yǒu)",
+"kelas": "动、副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "们",
+"pinyin": "men",
+"kelas": "后缀",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "面包",
+"pinyin": "miànbāo",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "面条儿",
+"pinyin": "miàntiáor",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "米饭",
+"pinyin": "mǐfàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "明年",
+"pinyin": "míngnián",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "明天",
+"pinyin": "míngtiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "名字",
+"pinyin": "míngzi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那",
+"pinyin": "nà",
+"kelas": "代、（连）",
+"level": 1,
+"level_raw": "1（2）"
+},
+{
+"hanzi": "哪",
+"pinyin": "nǎ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那边",
+"pinyin": "nàbiān",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那个",
+"pinyin": "nàge",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "哪个",
+"pinyin": "nǎge",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那里",
+"pinyin": "nàlǐ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "哪里",
+"pinyin": "nǎlǐ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "男",
+"pinyin": "nán",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "男朋友",
+"pinyin": "nánpéngyou",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那儿",
+"pinyin": "nàr",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "哪儿",
+"pinyin": "nǎr",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "那些",
+"pinyin": "nàxiē",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "哪些",
+"pinyin": "nǎxiē",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "呢",
+"pinyin": "ne",
+"kelas": "助",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "能",
+"pinyin": "néng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "你",
+"pinyin": "nǐ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "你好",
+"pinyin": "nǐ hǎo",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "年",
+"pinyin": "nián",
+"kelas": "名、量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "你们",
+"pinyin": "nǐmen",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "您",
+"pinyin": "nín",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "牛奶",
+"pinyin": "niúnǎi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "女",
+"pinyin": "nǚ",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "女儿",
+"pinyin": "nǚ'ér",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "女朋友",
+"pinyin": "nǚpéngyou",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "女士",
+"pinyin": "nǚshì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "朋友",
+"pinyin": "péngyou",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "便宜",
+"pinyin": "piányi",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "漂亮",
+"pinyin": "piàoliang",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "苹果",
+"pinyin": "píngguǒ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "七",
+"pinyin": "qī",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "前",
+"pinyin": "qián",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "钱",
+"pinyin": "qián",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "千",
+"pinyin": "qiān",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "起床",
+"pinyin": "qǐchuáng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "请",
+"pinyin": "qǐng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "请问",
+"pinyin": "qǐngwèn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "去",
+"pinyin": "qù",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "去年",
+"pinyin": "qùnián",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "热",
+"pinyin": "rè",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "人",
+"pinyin": "rén",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "认识",
+"pinyin": "rènshi",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "日",
+"pinyin": "rì",
+"kelas": "量、（名）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "三",
+"pinyin": "sān",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "上",
+"pinyin": "shàng",
+"kelas": "名、动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "上班",
+"pinyin": "shàngbān",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "商店",
+"pinyin": "shāngdiàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "上课",
+"pinyin": "shàngkè",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "上午",
+"pinyin": "shàngwǔ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "上学",
+"pinyin": "shàngxué",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "少",
+"pinyin": "shǎo",
+"kelas": "形、动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "谁",
+"pinyin": "shéi/shuí",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "生病",
+"pinyin": "shēngbìng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "什么",
+"pinyin": "shénme",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "十",
+"pinyin": "shí",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "事",
+"pinyin": "shì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "是",
+"pinyin": "shì",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "时候",
+"pinyin": "shíhou",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "时间",
+"pinyin": "shíjiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "手机",
+"pinyin": "shǒujī",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "书",
+"pinyin": "shū",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "书店",
+"pinyin": "shūdiàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "睡",
+"pinyin": "shuì",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "水",
+"pinyin": "shuǐ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "水果",
+"pinyin": "shuǐguǒ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "睡觉",
+"pinyin": "shuìjiào",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "说",
+"pinyin": "shuō",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "说话",
+"pinyin": "shuōhuà",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "四",
+"pinyin": "sì",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "岁",
+"pinyin": "suì",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "他",
+"pinyin": "tā",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "它",
+"pinyin": "tā",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "她",
+"pinyin": "tā",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "太",
+"pinyin": "tài",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "他们",
+"pinyin": "tāmen",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "它们",
+"pinyin": "tāmen",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "她们",
+"pinyin": "tāmen",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "天",
+"pinyin": "tiān",
+"kelas": "名、量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "天气",
+"pinyin": "tiānqì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "听",
+"pinyin": "tīng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "听见",
+"pinyin": "tīngjiàn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "同学",
+"pinyin": "tóngxué",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "外",
+"pinyin": "wài",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "外边",
+"pinyin": "wàibian",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "玩",
+"pinyin": "wán",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "晚",
+"pinyin": "wǎn",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "晚饭",
+"pinyin": "wǎnfàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "晚上",
+"pinyin": "wǎnshang",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "喂",
+"pinyin": "wèi",
+"kelas": "叹",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "问",
+"pinyin": "wèn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "问题",
+"pinyin": "wèntí",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "我",
+"pinyin": "wǒ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "我们",
+"pinyin": "wǒmen",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "五",
+"pinyin": "wǔ",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "午饭",
+"pinyin": "wǔfàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "下",
+"pinyin": "xià",
+"kelas": "名、动、量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "下雨",
+"pinyin": "xià yǔ",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "下班",
+"pinyin": "xiàbān",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "下课",
+"pinyin": "xiàkè",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "想",
+"pinyin": "xiǎng",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "先生",
+"pinyin": "xiānsheng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "现在",
+"pinyin": "xiànzài",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "小",
+"pinyin": "xiǎo",
+"kelas": "形、前缀",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "小朋友",
+"pinyin": "xiǎopéngyǒu",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "小时",
+"pinyin": "xiǎoshí",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "小学",
+"pinyin": "xiǎoxué",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "小学生",
+"pinyin": "xiǎoxuéshēng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "下午",
+"pinyin": "xiàwǔ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "写",
+"pinyin": "xiě",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "些",
+"pinyin": "xiē",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "谢谢",
+"pinyin": "xièxie",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "喜欢",
+"pinyin": "xǐhuan",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "新",
+"pinyin": "xīn",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "星期",
+"pinyin": "xīngqī",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "星期日",
+"pinyin": "xīngqīrì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "星期天",
+"pinyin": "xīngqītiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "休息",
+"pinyin": "xiūxi",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "学",
+"pinyin": "xué",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "雪",
+"pinyin": "xuě",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "学生",
+"pinyin": "xuéshēng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "学习",
+"pinyin": "xuéxí",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "学校",
+"pinyin": "xuéxiào",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "要",
+"pinyin": "yào",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "也",
+"pinyin": "yě",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "一",
+"pinyin": "yī",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "一半",
+"pinyin": "yíbàn",
+"kelas": "数",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "一点儿",
+"pinyin": "yìdiǎnr",
+"kelas": "数量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "衣服",
+"pinyin": "yīfu",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "医生",
+"pinyin": "yīshēng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "一下",
+"pinyin": "yíxià",
+"kelas": "数量、（副）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "一些",
+"pinyin": "yìxiē",
+"kelas": "数量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "医院",
+"pinyin": "yīyuàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "椅子",
+"pinyin": "yǐzi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "有",
+"pinyin": "yǒu",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "有的",
+"pinyin": "yǒude",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "有些",
+"pinyin": "yǒuxiē",
+"kelas": "代、（副）",
+"level": 1,
+"level_raw": "1（3）"
+},
+{
+"hanzi": "有（一） 点儿",
+"pinyin": "yǒu(yì)diǎnr",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "雨",
+"pinyin": "yǔ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "元",
+"pinyin": "yuán",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "月",
+"pinyin": "yuè",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "再",
+"pinyin": "zài",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "在",
+"pinyin": "zài",
+"kelas": "动、介、副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "再见",
+"pinyin": "zàijiàn",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "早",
+"pinyin": "zǎo",
+"kelas": "形",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "早饭",
+"pinyin": "zǎofàn",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "早上",
+"pinyin": "zǎoshang",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "怎么",
+"pinyin": "zěnme",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "怎么样",
+"pinyin": "zěnmeyàng",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "找",
+"pinyin": "zhǎo",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这",
+"pinyin": "zhè",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这边",
+"pinyin": "zhèbiān",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这个",
+"pinyin": "zhège",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这里",
+"pinyin": "zhèlǐ",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "真",
+"pinyin": "zhēn",
+"kelas": "副、（形）",
+"level": 1,
+"level_raw": "1（4）"
+},
+{
+"hanzi": "正在",
+"pinyin": "zhèngzài",
+"kelas": "副",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这儿",
+"pinyin": "zhèr",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "这些",
+"pinyin": "zhèxiē",
+"kelas": "代",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "只",
+"pinyin": "zhī",
+"kelas": "量",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "知道",
+"pinyin": "zhīdào",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "中国",
+"pinyin": "Zhōngguó",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "中文",
+"pinyin": "Zhōngwén",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "中午",
+"pinyin": "zhōngwǔ",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "中学",
+"pinyin": "zhōngxué",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "中学生",
+"pinyin": "zhōngxuéshēng",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "住",
+"pinyin": "zhù",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "桌子",
+"pinyin": "zhuōzi",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "字",
+"pinyin": "zì",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "坐",
+"pinyin": "zuò",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "做",
+"pinyin": "zuò",
+"kelas": "动",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "做饭",
+"pinyin": "zuò fàn",
+"kelas": "",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "昨天",
+"pinyin": "zuótiān",
+"kelas": "名",
+"level": 1,
+"level_raw": "1"
+},
+{
+"hanzi": "啊",
+"pinyin": "a",
+"kelas": "助",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "爱好",
+"pinyin": "àihào",
+"kelas": "动、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "白色",
+"pinyin": "báisè",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "班",
+"pinyin": "bān",
+"kelas": "名、（量）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "帮",
+"pinyin": "bāng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "帮忙",
+"pinyin": "bāngmáng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "包",
+"pinyin": "bāo",
+"kelas": "动、名、量",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "本子",
+"pinyin": "běnzi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "比",
+"pinyin": "bǐ",
+"kelas": "动、介",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "笔",
+"pinyin": "bǐ",
+"kelas": "名、（量）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "别",
+"pinyin": "bié",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "不好意思",
+"pinyin": "bù hǎoyìsi",
+"kelas": "",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "不错",
+"pinyin": "búcuò",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "长",
+"pinyin": "cháng",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "车站",
+"pinyin": "chēzhàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "出",
+"pinyin": "chū",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "床",
+"pinyin": "chuáng",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "出国",
+"pinyin": "chūguó",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "出来",
+"pinyin": "chūlái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "出门",
+"pinyin": "chūmén",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "出去",
+"pinyin": "chūqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "词",
+"pinyin": "cí",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "次",
+"pinyin": "cì",
+"kelas": "量、（形）",
+"level": 2,
+"level_raw": "2（7-9）"
+},
+{
+"hanzi": "从",
+"pinyin": "cóng",
+"kelas": "介、（副）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "从小",
+"pinyin": "cóngxiǎo",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "错",
+"pinyin": "cuò",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "打",
+"pinyin": "dǎ",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "打车",
+"pinyin": "dǎchē",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "打开",
+"pinyin": "dǎkāi",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "但",
+"pinyin": "dàn",
+"kelas": "连、（副）",
+"level": 2,
+"level_raw": "2（7-9）"
+},
+{
+"hanzi": "但是",
+"pinyin": "dànshì",
+"kelas": "连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "得",
+"pinyin": "de",
+"kelas": "助",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "地",
+"pinyin": "de",
+"kelas": "助",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "等",
+"pinyin": "děng",
+"kelas": "动、（介）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "点",
+"pinyin": "diǎn",
+"kelas": "动、（名、 量）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "地铁",
+"pinyin": "dìtiě",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "动",
+"pinyin": "dòng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "懂",
+"pinyin": "dǒng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "饭馆",
+"pinyin": "fànguǎn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "飞",
+"pinyin": "fēi",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "高",
+"pinyin": "gāo",
+"kelas": "形、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "告诉",
+"pinyin": "gàosu",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "高中",
+"pinyin": "gāozhōng",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "跟",
+"pinyin": "gēn",
+"kelas": "介、连、 （名、动）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "个子",
+"pinyin": "gèzi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "公交车",
+"pinyin": "gōngjiāochē",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "过",
+"pinyin": "guo",
+"kelas": "助",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "过",
+"pinyin": "guò",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "过来",
+"pinyin": "guòlái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "过年",
+"pinyin": "guònián",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "过去",
+"pinyin": "guòqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "还是",
+"pinyin": "háishi",
+"kelas": "副、连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "黑色",
+"pinyin": "hēisè",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "红茶",
+"pinyin": "hóngchá",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "红色",
+"pinyin": "hóngsè",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "后面",
+"pinyin": "hòumiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "画",
+"pinyin": "huà",
+"kelas": "动、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "花",
+"pinyin": "huā",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "花",
+"pinyin": "huā",
+"kelas": "名、（形）",
+"level": 2,
+"level_raw": "2（6）"
+},
+{
+"hanzi": "坏",
+"pinyin": "huài",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "回来",
+"pinyin": "huílái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "回去",
+"pinyin": "huíqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "间",
+"pinyin": "jiān",
+"kelas": "量、（名）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "教",
+"pinyin": "jiāo",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "教室",
+"pinyin": "jiàoshì",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "机场",
+"pinyin": "jīchǎng",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "记得",
+"pinyin": "jìde",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "介绍",
+"pinyin": "jièshào",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "进",
+"pinyin": "jìn",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "近",
+"pinyin": "jìn",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "经常",
+"pinyin": "jīngcháng",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "进来",
+"pinyin": "jìnlái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "进去",
+"pinyin": "jìnqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "机票",
+"pinyin": "jīpiào",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "就",
+"pinyin": "jiù",
+"kelas": "副、（介）",
+"level": 2,
+"level_raw": "2（7-9）"
+},
+{
+"hanzi": "酒店",
+"pinyin": "jiǔdiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "咖啡",
+"pinyin": "kāfēi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "开始",
+"pinyin": "kāishǐ",
+"kelas": "动、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "开学",
+"pinyin": "kāixué",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "考",
+"pinyin": "kǎo",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "考试",
+"pinyin": "kǎoshì",
+"kelas": "动、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "可能",
+"pinyin": "kěnéng",
+"kelas": "形、名、动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "快",
+"pinyin": "kuài",
+"kelas": "形、副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "快乐",
+"pinyin": "kuàilè",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "快要",
+"pinyin": "kuàiyào",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "裤子",
+"pinyin": "kùzi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "篮球",
+"pinyin": "lánqiú",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "累",
+"pinyin": "lèi",
+"kelas": "形、动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "离",
+"pinyin": "lí",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "里面",
+"pinyin": "lǐmiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "楼",
+"pinyin": "lóu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "路",
+"pinyin": "lù",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "绿茶",
+"pinyin": "lǜchá",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "绿色",
+"pinyin": "lǜsè",
+"kelas": "名、（形）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "路上",
+"pinyin": "lùshang",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "旅游",
+"pinyin": "lǚyóu",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "慢",
+"pinyin": "màn",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "每",
+"pinyin": "měi",
+"kelas": "代、（副）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "没意思",
+"pinyin": "méi yìsi",
+"kelas": "",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "门",
+"pinyin": "mén",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "门口",
+"pinyin": "ménkǒu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "门票",
+"pinyin": "ménpiào",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "面",
+"pinyin": "miàn",
+"kelas": "后缀、（动、 名、量）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "名",
+"pinyin": "míng",
+"kelas": "名、量",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "拿",
+"pinyin": "ná",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "奶茶",
+"pinyin": "nǎichá",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "奶奶",
+"pinyin": "nǎinai",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "那么",
+"pinyin": "nàme",
+"kelas": "代、连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "男孩儿",
+"pinyin": "nánháir",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "那样",
+"pinyin": "nàyàng",
+"kelas": "代",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "鸟",
+"pinyin": "niǎo",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "女孩儿",
+"pinyin": "nǚháir",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "旁边",
+"pinyin": "pángbiān",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "跑",
+"pinyin": "pǎo",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "跑步",
+"pinyin": "pǎobù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "票",
+"pinyin": "piào",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "前面",
+"pinyin": "qiánmiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "起来",
+"pinyin": "qǐlái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "晴",
+"pinyin": "qíng",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "球",
+"pinyin": "qiú",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "妻子",
+"pinyin": "qīzi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "让",
+"pinyin": "ràng",
+"kelas": "动、（介）",
+"level": 2,
+"level_raw": "2（4）"
+},
+{
+"hanzi": "肉",
+"pinyin": "ròu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "商场",
+"pinyin": "shāngchǎng",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "上来",
+"pinyin": "shànglái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "上面",
+"pinyin": "shàngmiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "上去",
+"pinyin": "shàngqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "上网",
+"pinyin": "shàngwǎng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "生日",
+"pinyin": "shēngrì",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "身体",
+"pinyin": "shēntǐ",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "时",
+"pinyin": "shí",
+"kelas": "名、（量）",
+"level": 2,
+"level_raw": "2（6）"
+},
+{
+"hanzi": "事情",
+"pinyin": "shìqing",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "手",
+"pinyin": "shǒu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "手表",
+"pinyin": "shǒubiǎo",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "书包",
+"pinyin": "shūbāo",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "舒服",
+"pinyin": "shūfu",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "送",
+"pinyin": "sòng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "虽然",
+"pinyin": "suīrán",
+"kelas": "连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "所以",
+"pinyin": "suǒyǐ",
+"kelas": "连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "疼",
+"pinyin": "téng",
+"kelas": "形、（动）",
+"level": 2,
+"level_raw": "2（6）"
+},
+{
+"hanzi": "题",
+"pinyin": "tí",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "踢",
+"pinyin": "tī",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "条",
+"pinyin": "tiáo",
+"kelas": "量、（名）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "跳舞",
+"pinyin": "tiàowǔ",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "头",
+"pinyin": "tóu",
+"kelas": "名、（量）、 （形）",
+"level": 2,
+"level_raw": "2（3）（5）"
+},
+{
+"hanzi": "外国",
+"pinyin": "wàiguó",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "外面",
+"pinyin": "wàimiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "完",
+"pinyin": "wán",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "万",
+"pinyin": "wàn",
+"kelas": "数",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "忘",
+"pinyin": "wàng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "往",
+"pinyin": "wǎng",
+"kelas": "动、介",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "网上",
+"pinyin": "wǎngshang",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "位",
+"pinyin": "wèi",
+"kelas": "量",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "为什么",
+"pinyin": "wèi shénme",
+"kelas": "",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "洗",
+"pinyin": "xǐ",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "下来",
+"pinyin": "xiàlái",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "下面",
+"pinyin": "xiàmiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "笑",
+"pinyin": "xiào",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "小孩儿",
+"pinyin": "xiǎoháir",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "小时候",
+"pinyin": "xiǎoshíhou",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "下去",
+"pinyin": "xiàqù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "姓",
+"pinyin": "xìng",
+"kelas": "名、动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "姓名",
+"pinyin": "xìngmíng",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "洗手间",
+"pinyin": "xǐshǒujiān",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "希望",
+"pinyin": "xīwàng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "眼睛",
+"pinyin": "yǎnjing",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "颜色",
+"pinyin": "yánsè",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "药",
+"pinyin": "yào",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "药店",
+"pinyin": "yàodiàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "爷爷",
+"pinyin": "yéye",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "一会儿",
+"pinyin": "yíhuìr",
+"kelas": "数量、（副）",
+"level": 2,
+"level_raw": "2（3）"
+},
+{
+"hanzi": "已经",
+"pinyin": "yǐjīng",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "阴",
+"pinyin": "yīn",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "因为",
+"pinyin": "yīnwèi",
+"kelas": "介、连",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "一起",
+"pinyin": "yìqǐ",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "意思",
+"pinyin": "yìsi",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "游",
+"pinyin": "yóu",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "右",
+"pinyin": "yòu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "有意思",
+"pinyin": "yǒu yìsi",
+"kelas": "",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "右边",
+"pinyin": "yòubian",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "有时 （候）",
+"pinyin": "yǒushí(hou)",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "游泳",
+"pinyin": "yóuyǒng",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "鱼",
+"pinyin": "yú",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "远",
+"pinyin": "yuǎn",
+"kelas": "形",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "运动",
+"pinyin": "yùndòng",
+"kelas": "动、名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "站",
+"pinyin": "zhàn",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "丈夫",
+"pinyin": "zhàngfu",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "着",
+"pinyin": "zhe",
+"kelas": "助",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "这么",
+"pinyin": "zhème",
+"kelas": "代",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "正",
+"pinyin": "zhèng",
+"kelas": "副、（形）",
+"level": 2,
+"level_raw": "2（5）"
+},
+{
+"hanzi": "这样",
+"pinyin": "zhèyàng",
+"kelas": "代",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "周",
+"pinyin": "zhōu",
+"kelas": "名、（量）",
+"level": 2,
+"level_raw": "2（6）"
+},
+{
+"hanzi": "准备",
+"pinyin": "zhǔnbèi",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "自己",
+"pinyin": "zìjǐ",
+"kelas": "代",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "走",
+"pinyin": "zǒu",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "走路",
+"pinyin": "zǒulù",
+"kelas": "动",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "最",
+"pinyin": "zuì",
+"kelas": "副",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "左",
+"pinyin": "zuǒ",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "左边",
+"pinyin": "zuǒbian",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "足球",
+"pinyin": "zúqiú",
+"kelas": "名",
+"level": 2,
+"level_raw": "2"
+},
+{
+"hanzi": "矮",
+"pinyin": "ǎi",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "爱人",
+"pinyin": "àiren",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "安静",
+"pinyin": "ānjìng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "安全",
+"pinyin": "ānquán",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "阿姨",
+"pinyin": "āyí",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "把",
+"pinyin": "bǎ",
+"kelas": "量、介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "办",
+"pinyin": "bàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "搬",
+"pinyin": "bān",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "办法",
+"pinyin": "bànfǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "办公室",
+"pinyin": "bàngōngshì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "帮助",
+"pinyin": "bāngzhù",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "班级",
+"pinyin": "bānjí",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "搬家",
+"pinyin": "bānjiā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "半天",
+"pinyin": "bàntiān",
+"kelas": "数量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "饱",
+"pinyin": "bǎo",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "报纸",
+"pinyin": "bàozhǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "被",
+"pinyin": "bèi",
+"kelas": "介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "北",
+"pinyin": "běi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "北方",
+"pinyin": "běifāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "变",
+"pinyin": "biàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "遍",
+"pinyin": "biàn",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "变成",
+"pinyin": "biànchéng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "变化",
+"pinyin": "biànhuà",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "表演",
+"pinyin": "biǎoyǎn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "别的",
+"pinyin": "biéde",
+"kelas": "代",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "别人",
+"pinyin": "biérén",
+"kelas": "代",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "笔记",
+"pinyin": "bǐjì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "比较",
+"pinyin": "bǐjiào",
+"kelas": "动、介、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "笔记本",
+"pinyin": "bǐjìběn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "冰",
+"pinyin": "bīng",
+"kelas": "名、（动）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "冰激凌",
+"pinyin": "bīngjīlíng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "病人",
+"pinyin": "bìngrén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "宾馆",
+"pinyin": "bīnguǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "冰箱",
+"pinyin": "bīngxiāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "比如",
+"pinyin": "bǐrú",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "比赛",
+"pinyin": "bǐsài",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "必须",
+"pinyin": "bìxū",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不同",
+"pinyin": "bù tóng",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不但",
+"pinyin": "búdàn",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不见",
+"pinyin": "bújiàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不久",
+"pinyin": "bùjiǔ",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不行",
+"pinyin": "bùxíng",
+"kelas": "动、形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "不用",
+"pinyin": "búyòng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "才",
+"pinyin": "cái",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "菜单",
+"pinyin": "càidān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "参加",
+"pinyin": "cānjiā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "草",
+"pinyin": "cǎo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "草地",
+"pinyin": "cǎodì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "层",
+"pinyin": "céng",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "查",
+"pinyin": "chá",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "差",
+"pinyin": "chà",
+"kelas": "形、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "差不多",
+"pinyin": "chàbuduō",
+"kelas": "形、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "尝",
+"pinyin": "cháng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "常",
+"pinyin": "cháng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "常见",
+"pinyin": "cháng jiàn",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "常用",
+"pinyin": "cháng yòng",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "常常",
+"pinyin": "chángcháng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "成绩",
+"pinyin": "chéngjì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "城市",
+"pinyin": "chéngshì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "衬衫",
+"pinyin": "chènshān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "迟到",
+"pinyin": "chídào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "船",
+"pinyin": "chuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "出发",
+"pinyin": "chūfā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "除了",
+"pinyin": "chúle",
+"kelas": "介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "春天",
+"pinyin": "chūntiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "出生",
+"pinyin": "chūshēng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "出院",
+"pinyin": "chūyuàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "初中",
+"pinyin": "chūzhōng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "词典",
+"pinyin": "cídiǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "聪明",
+"pinyin": "cōngmíng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "大概",
+"pinyin": "dàgài",
+"kelas": "形、副、 （名）",
+"level": 3,
+"level_raw": "3（6）"
+},
+{
+"hanzi": "带",
+"pinyin": "dài",
+"kelas": "动、（名）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "蛋糕",
+"pinyin": "dàngāo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "当然",
+"pinyin": "dāngrán",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "担心",
+"pinyin": "dānxīn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "到处",
+"pinyin": "dàochù",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "大人",
+"pinyin": "dàren",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "打扫",
+"pinyin": "dǎsǎo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "打算",
+"pinyin": "dǎsuàn",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "大小",
+"pinyin": "dàxiǎo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "大熊猫",
+"pinyin": "dàxióngmāo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "大衣",
+"pinyin": "dàyī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "得",
+"pinyin": "dé",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "得到",
+"pinyin": "dédào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "得分",
+"pinyin": "défēn",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "的话",
+"pinyin": "dehuà",
+"kelas": "助",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "得",
+"pinyin": "děi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "灯",
+"pinyin": "dēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "地",
+"pinyin": "dì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "电",
+"pinyin": "diàn",
+"kelas": "名、（动）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "电梯",
+"pinyin": "diàntī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "电子书",
+"pinyin": "diànzǐshū",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "地点",
+"pinyin": "dìdiǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "地方",
+"pinyin": "dìfang",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "地图",
+"pinyin": "dìtú",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "丢",
+"pinyin": "diū",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "东",
+"pinyin": "dōng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "东北",
+"pinyin": "dōngběi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "懂得",
+"pinyin": "dǒngde",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "东方",
+"pinyin": "dōngfāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "东南",
+"pinyin": "dōngnán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "冬天",
+"pinyin": "dōngtiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "动物",
+"pinyin": "dòngwù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "动物园",
+"pinyin": "dòngwùyuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "段",
+"pinyin": "duàn",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "短",
+"pinyin": "duǎn",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "短裤",
+"pinyin": "duǎnkù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "锻炼",
+"pinyin": "duànliàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "对话",
+"pinyin": "duìhuà",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "饿",
+"pinyin": "è",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "耳朵",
+"pinyin": "ěrduo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "耳机",
+"pinyin": "ěrjī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "而且",
+"pinyin": "érqiě",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "发",
+"pinyin": "fā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "放",
+"pinyin": "fàng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "方便",
+"pinyin": "fāngbiàn",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "方便面",
+"pinyin": "fāngbiànmiàn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "方法",
+"pinyin": "fāngfǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "放假",
+"pinyin": "fàngjià",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "方向",
+"pinyin": "fāngxiàng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "放心",
+"pinyin": "fàngxīn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "放学",
+"pinyin": "fàngxué",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "房子",
+"pinyin": "fángzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "发烧",
+"pinyin": "fāshāo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "发生",
+"pinyin": "fāshēng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "发现",
+"pinyin": "fāxiàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "发展",
+"pinyin": "fāzhǎn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "风",
+"pinyin": "fēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "封",
+"pinyin": "fēng",
+"kelas": "量、（动）",
+"level": 3,
+"level_raw": "3（6）"
+},
+{
+"hanzi": "分开",
+"pinyin": "fēnkāi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "附近",
+"pinyin": "fùjìn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "夫妻",
+"pinyin": "fūqī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "服务",
+"pinyin": "fúwù",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "复习",
+"pinyin": "fùxí",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "该",
+"pinyin": "gāi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "干",
+"pinyin": "gàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "感兴趣",
+"pinyin": "gǎn xìngqù",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "感到",
+"pinyin": "gǎndào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刚",
+"pinyin": "gāng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刚才",
+"pinyin": "gāngcái",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刚刚",
+"pinyin": "gānggāng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "干净",
+"pinyin": "gānjìng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "感冒",
+"pinyin": "gǎnmào",
+"kelas": "名、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "高铁",
+"pinyin": "gāotiě",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "更",
+"pinyin": "gèng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "根据",
+"pinyin": "gēnjù",
+"kelas": "动、介、 （名）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "公斤",
+"pinyin": "gōngjīn",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "公园",
+"pinyin": "gōngyuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "工作日",
+"pinyin": "gōngzuòrì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刮",
+"pinyin": "guā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "关",
+"pinyin": "guān",
+"kelas": "动、（名）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "关机",
+"pinyin": "guānjī",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "关系",
+"pinyin": "guānxì",
+"kelas": "名、（动）",
+"level": 3,
+"level_raw": "3（4）"
+},
+{
+"hanzi": "关心",
+"pinyin": "guānxīn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "关于",
+"pinyin": "guānyú",
+"kelas": "介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "关注",
+"pinyin": "guānzhù",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "国家",
+"pinyin": "guójiā",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "过节",
+"pinyin": "guòjié",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "过去",
+"pinyin": "guòqù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "故事",
+"pinyin": "gùshi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "海",
+"pinyin": "hǎi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "害怕",
+"pinyin": "hàipà",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "好多",
+"pinyin": "hǎoduō",
+"kelas": "数",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "好久",
+"pinyin": "hǎojiǔ",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "号码",
+"pinyin": "hàomǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "好像",
+"pinyin": "hǎoxiàng",
+"kelas": "动、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "河",
+"pinyin": "hé",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "黑板",
+"pinyin": "hēibǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "合适",
+"pinyin": "héshì",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "红绿灯",
+"pinyin": "hóng-lǜdēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "后来",
+"pinyin": "hòulái",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "后年",
+"pinyin": "hòunián",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "后天",
+"pinyin": "hòutiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "画家",
+"pinyin": "huàjiā",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "还",
+"pinyin": "huán",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "换",
+"pinyin": "huàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "黄色",
+"pinyin": "huángsè",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "环境",
+"pinyin": "huánjìng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "欢迎",
+"pinyin": "huānyíng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "花园",
+"pinyin": "huāyuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "会",
+"pinyin": "huì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "回答",
+"pinyin": "huídá",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "会议",
+"pinyin": "huìyì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "或",
+"pinyin": "huò",
+"kelas": "连、（副）",
+"level": 3,
+"level_raw": "3（6）"
+},
+{
+"hanzi": "或者",
+"pinyin": "huòzhě",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "护照",
+"pinyin": "hùzhào",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "极",
+"pinyin": "jí",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "急",
+"pinyin": "jí",
+"kelas": "形、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "记",
+"pinyin": "jì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "季",
+"pinyin": "jì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "鸡",
+"pinyin": "jī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "加",
+"pinyin": "jiā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "检查",
+"pinyin": "jiǎnchá",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "坚持",
+"pinyin": "jiānchí",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "简单",
+"pinyin": "jiǎndān",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "讲",
+"pinyin": "jiǎng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "健康",
+"pinyin": "jiànkāng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "见面",
+"pinyin": "jiànmiàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "检票",
+"pinyin": "jiǎnpiào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "角",
+"pinyin": "jiǎo",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "脚",
+"pinyin": "jiǎo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "假期",
+"pinyin": "jiàqī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "节",
+"pinyin": "jié",
+"kelas": "量、名、 （动）",
+"level": 3,
+"level_raw": "3（4）"
+},
+{
+"hanzi": "借",
+"pinyin": "jiè",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "接",
+"pinyin": "jiē",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "街",
+"pinyin": "jiē",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "结婚",
+"pinyin": "jiéhūn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "解决",
+"pinyin": "jiějué",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "姐妹",
+"pinyin": "jiěmèi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "节目",
+"pinyin": "jiémù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "节日",
+"pinyin": "jiérì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "结束",
+"pinyin": "jiéshù",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "几乎",
+"pinyin": "jīhū",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "机会",
+"pinyin": "jīhuì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "季节",
+"pinyin": "jìjié",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "斤",
+"pinyin": "jīn",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "经过",
+"pinyin": "jīngguò",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "经理",
+"pinyin": "jīnglǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "旧",
+"pinyin": "jiù",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "久",
+"pinyin": "jiǔ",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "酒",
+"pinyin": "jiǔ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "句",
+"pinyin": "jù",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "决定",
+"pinyin": "juédìng",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "句子",
+"pinyin": "jùzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "卡",
+"pinyin": "kǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "开花",
+"pinyin": "kāihuā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "开会",
+"pinyin": "kāihuì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "开机",
+"pinyin": "kāijī",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "开心",
+"pinyin": "kāixīn",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "看来",
+"pinyin": "kànlái",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刻",
+"pinyin": "kè",
+"kelas": "量、（动）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "可",
+"pinyin": "kě",
+"kelas": "连、（副）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "渴",
+"pinyin": "kě",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "可爱",
+"pinyin": "kě'ài",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "课本",
+"pinyin": "kèběn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "客人",
+"pinyin": "kèrén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "可是",
+"pinyin": "kěshì",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "课文",
+"pinyin": "kèwén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "空调",
+"pinyin": "kōngtiáo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "哭",
+"pinyin": "kū",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "筷子",
+"pinyin": "kuàizi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "矿泉水",
+"pinyin": "kuàngquánshuǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "来自",
+"pinyin": "láizì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "蓝",
+"pinyin": "lán",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "老",
+"pinyin": "lǎo",
+"kelas": "形、前缀、 （副）",
+"level": 3,
+"level_raw": "3（4）"
+},
+{
+"hanzi": "老人",
+"pinyin": "lǎorén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "练",
+"pinyin": "liàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "脸",
+"pinyin": "liǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "辆",
+"pinyin": "liàng",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "凉快",
+"pinyin": "liángkuai",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "练习",
+"pinyin": "liànxí",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "聊",
+"pinyin": "liáo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "了解",
+"pinyin": "liǎojiě",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "聊天儿",
+"pinyin": "liáotiānr",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "离开",
+"pinyin": "líkāi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "邻居",
+"pinyin": "línjū",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "历史",
+"pinyin": "lìshǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "留学",
+"pinyin": "liúxué",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "留学生",
+"pinyin": "liúxuéshēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "礼物",
+"pinyin": "lǐwù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "楼梯",
+"pinyin": "lóutī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "路边",
+"pinyin": "lùbiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "路口",
+"pinyin": "lùkǒu",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "马",
+"pinyin": "mǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "马路",
+"pinyin": "mǎlù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "满意",
+"pinyin": "mǎnyì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "毛",
+"pinyin": "máo",
+"kelas": "量、（名）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "马上",
+"pinyin": "mǎshàng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "米",
+"pinyin": "mǐ",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "面前",
+"pinyin": "miànqián",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "明白",
+"pinyin": "míngbai",
+"kelas": "形、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "名单",
+"pinyin": "míngdān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "名人",
+"pinyin": "míngrén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "南",
+"pinyin": "nán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "难",
+"pinyin": "nán",
+"kelas": "形、（动）",
+"level": 3,
+"level_raw": "3（6）"
+},
+{
+"hanzi": "南方",
+"pinyin": "nánfāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "难过",
+"pinyin": "nánguò",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "难看",
+"pinyin": "nánkàn",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "男人",
+"pinyin": "nánrén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "男生",
+"pinyin": "nánshēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "难题",
+"pinyin": "nántí",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "难听",
+"pinyin": "nántīng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "年级",
+"pinyin": "niánjí",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "年轻",
+"pinyin": "niánqīng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "牛",
+"pinyin": "niú",
+"kelas": "名、（形）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "努力",
+"pinyin": "nǔlì",
+"kelas": "动、形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "女人",
+"pinyin": "nǚrén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "女生",
+"pinyin": "nǚshēng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "爬",
+"pinyin": "pá",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "怕",
+"pinyin": "pà",
+"kelas": "动、（副）",
+"level": 3,
+"level_raw": "3（4）"
+},
+{
+"hanzi": "拍照",
+"pinyin": "pāizhào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "胖",
+"pinyin": "pàng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "盘子",
+"pinyin": "pánzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "啤酒",
+"pinyin": "píjiǔ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "平时",
+"pinyin": "píngshí",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "瓶子",
+"pinyin": "píngzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "骑",
+"pinyin": "qí",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "起",
+"pinyin": "qǐ",
+"kelas": "动、（量）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "铅笔",
+"pinyin": "qiānbǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "前年",
+"pinyin": "qiánnián",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "前天",
+"pinyin": "qiántiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "汽车",
+"pinyin": "qìchē",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "起飞",
+"pinyin": "qǐfēi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "奇怪",
+"pinyin": "qíguài",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "清楚",
+"pinyin": "qīngchu",
+"kelas": "形、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "请假",
+"pinyin": "qǐngjià",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "请客",
+"pinyin": "qǐngkè",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "其实",
+"pinyin": "qíshí",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "其他",
+"pinyin": "qítā",
+"kelas": "代",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "球场",
+"pinyin": "qiúchǎng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "秋天",
+"pinyin": "qiūtiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "裙子",
+"pinyin": "qúnzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "然后",
+"pinyin": "ránhòu",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "认得",
+"pinyin": "rènde",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "认为",
+"pinyin": "rènwéi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "认真",
+"pinyin": "rènzhēn",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "热情",
+"pinyin": "rèqíng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "容易",
+"pinyin": "róngyì",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "如果",
+"pinyin": "rúguǒ",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "伞",
+"pinyin": "sǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "扫",
+"pinyin": "sǎo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "沙发",
+"pinyin": "shāfā",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "山",
+"pinyin": "shān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "上衣",
+"pinyin": "shàngyī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "勺子",
+"pinyin": "sháozi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "身边",
+"pinyin": "shēnbiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "声",
+"pinyin": "shēng",
+"kelas": "名、量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "身高",
+"pinyin": "shēngāo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "生活",
+"pinyin": "shēnghuó",
+"kelas": "名、动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "生气",
+"pinyin": "shēngqì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "声音",
+"pinyin": "shēngyīn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "市",
+"pinyin": "shì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "试",
+"pinyin": "shì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "室",
+"pinyin": "shì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "世界",
+"pinyin": "shìjiè",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "受",
+"pinyin": "shòu",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "瘦",
+"pinyin": "shòu",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "收",
+"pinyin": "shōu",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "受到",
+"pinyin": "shòudào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "收到",
+"pinyin": "shōudào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "树",
+"pinyin": "shù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "刷",
+"pinyin": "shuā",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "双",
+"pinyin": "shuāng",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "水平",
+"pinyin": "shuǐpíng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "叔叔",
+"pinyin": "shūshu",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "数学",
+"pinyin": "shùxué",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "四季",
+"pinyin": "sìjì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "司机",
+"pinyin": "sījī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "太阳",
+"pinyin": "tàiyáng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "糖",
+"pinyin": "táng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "特别",
+"pinyin": "tèbié",
+"kelas": "形、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "甜",
+"pinyin": "tián",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "跳",
+"pinyin": "tiào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "提高",
+"pinyin": "tígāo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "挺",
+"pinyin": "tǐng",
+"kelas": "副、（动）",
+"level": 3,
+"level_raw": "3（7-9）"
+},
+{
+"hanzi": "听说",
+"pinyin": "tīngshuō",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "体育",
+"pinyin": "tǐyù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "体育馆",
+"pinyin": "tǐyùguǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "同事",
+"pinyin": "tóngshì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "同意",
+"pinyin": "tóngyì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "头发",
+"pinyin": "tóufa",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "腿",
+"pinyin": "tuǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "突然",
+"pinyin": "tūrán",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "图书馆",
+"pinyin": "túshūguǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "外地",
+"pinyin": "wàidì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "外卖",
+"pinyin": "wàimài",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "外语",
+"pinyin": "wàiyǔ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "碗",
+"pinyin": "wǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "完成",
+"pinyin": "wánchéng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "晚点",
+"pinyin": "wǎndiǎn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "忘记",
+"pinyin": "wàngjì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "网球",
+"pinyin": "wǎngqiú",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "网站",
+"pinyin": "wǎngzhàn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "晚会",
+"pinyin": "wǎnhuì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "为",
+"pinyin": "wèi",
+"kelas": "介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "为了",
+"pinyin": "wèile",
+"kelas": "介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "卫生间",
+"pinyin": "wèishēngjiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "文化",
+"pinyin": "wénhuà",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "屋子",
+"pinyin": "wūzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "西",
+"pinyin": "xī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "喜爱",
+"pinyin": "xǐ'ài",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "先",
+"pinyin": "xiān",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "向",
+"pinyin": "xiàng",
+"kelas": "动、介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "像",
+"pinyin": "xiàng",
+"kelas": "动、（副）、 （名）",
+"level": 3,
+"level_raw": "3（4）（7-9）"
+},
+{
+"hanzi": "相机",
+"pinyin": "xiàngjī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "香蕉",
+"pinyin": "xiāngjiāo",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "相信",
+"pinyin": "xiāngxìn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "箱子",
+"pinyin": "xiāngzi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "小区",
+"pinyin": "xiǎoqū",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "小心",
+"pinyin": "xiǎoxīn",
+"kelas": "动、形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "校园",
+"pinyin": "xiàoyuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "校长",
+"pinyin": "xiàozhǎng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "夏天",
+"pinyin": "xiàtiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "西北",
+"pinyin": "xīběi",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "鞋",
+"pinyin": "xié",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "西方",
+"pinyin": "xīfāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "西瓜",
+"pinyin": "xīguā",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "习惯",
+"pinyin": "xíguàn",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "信",
+"pinyin": "xìn",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "西南",
+"pinyin": "xīnán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "行",
+"pinyin": "xíng",
+"kelas": "动、形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "行李",
+"pinyin": "xíngli",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "兴趣",
+"pinyin": "xìngqù",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "心里",
+"pinyin": "xīnlǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "新年",
+"pinyin": "xīnnián",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "新闻",
+"pinyin": "xīnwén",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "新鲜",
+"pinyin": "xīnxiān",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "信用卡",
+"pinyin": "xìnyòngkǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "休假",
+"pinyin": "xiūjià",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "洗衣机",
+"pinyin": "xǐyījī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "洗澡",
+"pinyin": "xǐzǎo",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "选",
+"pinyin": "xuǎn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "选择",
+"pinyin": "xuǎnzé",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "学期",
+"pinyin": "xuéqī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "需要",
+"pinyin": "xūyào",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "牙",
+"pinyin": "yá",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "羊",
+"pinyin": "yáng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "养",
+"pinyin": "yǎng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "要求",
+"pinyin": "yāoqiú",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "牙刷",
+"pinyin": "yáshuā",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "页",
+"pinyin": "yè",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一般",
+"pinyin": "yìbān",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一边",
+"pinyin": "yìbiān",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一定",
+"pinyin": "yídìng",
+"kelas": "形、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一共",
+"pinyin": "yígòng",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以后",
+"pinyin": "yǐhòu",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一块儿",
+"pinyin": "yíkuàir",
+"kelas": "名、副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "应该",
+"pinyin": "yīnggāi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "影响",
+"pinyin": "yǐngxiǎng",
+"kelas": "动、名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "银行",
+"pinyin": "yínháng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "银行卡",
+"pinyin": "yínhángkǎ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "饮料",
+"pinyin": "yǐnliào",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "音乐",
+"pinyin": "yīnyuè",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以前",
+"pinyin": "yǐqián",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以上",
+"pinyin": "yǐshàng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以外",
+"pinyin": "yǐwài",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以为",
+"pinyin": "yǐwéi",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "以下",
+"pinyin": "yǐxià",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一样",
+"pinyin": "yíyàng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "一直",
+"pinyin": "yìzhí",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "用",
+"pinyin": "yòng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "又",
+"pinyin": "yòu",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "有关",
+"pinyin": "yǒuguān",
+"kelas": "动、介",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "邮件",
+"pinyin": "yóujiàn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "游客",
+"pinyin": "yóukè",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "有名",
+"pinyin": "yǒumíng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "游戏",
+"pinyin": "yóuxì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "邮箱",
+"pinyin": "yóuxiāng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "有用",
+"pinyin": "yǒuyòng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "园",
+"pinyin": "yuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "员",
+"pinyin": "yuán",
+"kelas": "后缀",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "愿意",
+"pinyin": "yuànyì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "遇到",
+"pinyin": "yùdào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "越",
+"pinyin": "yuè",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "月亮",
+"pinyin": "yuèliang",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "遇见",
+"pinyin": "yùjiàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "羽毛球",
+"pinyin": "yǔmáoqiú",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "运动会",
+"pinyin": "yùndònghuì",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "运动员",
+"pinyin": "yùndòngyuán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "语言",
+"pinyin": "yǔyán",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "雨衣",
+"pinyin": "yǔyī",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "脏",
+"pinyin": "zāng",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "咱们",
+"pinyin": "zánmen",
+"kelas": "代",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "怎么办",
+"pinyin": "zěnmebàn",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "怎样",
+"pinyin": "zěnyàng",
+"kelas": "代",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "站",
+"pinyin": "zhàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "长",
+"pinyin": "zhǎng",
+"kelas": "动、后缀",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "张",
+"pinyin": "zhāng",
+"kelas": "动、量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "照",
+"pinyin": "zhào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "照顾",
+"pinyin": "zhàogù",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "着急",
+"pinyin": "zháojí",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "照片",
+"pinyin": "zhàopiàn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "照相",
+"pinyin": "zhàoxiàng",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "只",
+"pinyin": "zhǐ",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "纸",
+"pinyin": "zhǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "只能",
+"pinyin": "zhǐ néng",
+"kelas": "",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "直到",
+"pinyin": "zhídào",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "只是",
+"pinyin": "zhǐshì",
+"kelas": "副、连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "只要",
+"pinyin": "zhǐyào",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "只有",
+"pinyin": "zhǐyǒu",
+"kelas": "连",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "种",
+"pinyin": "zhǒng",
+"kelas": "量",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "中",
+"pinyin": "zhōng",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "中间",
+"pinyin": "zhōngjiān",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "重要",
+"pinyin": "zhòngyào",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "终于",
+"pinyin": "zhōngyú",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "周末",
+"pinyin": "zhōumò",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "主要",
+"pinyin": "zhǔyào",
+"kelas": "形",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "注意",
+"pinyin": "zhùyì",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "住院",
+"pinyin": "zhùyuàn",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "子",
+"pinyin": "zi",
+"kelas": "后缀",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "字典",
+"pinyin": "zìdiǎn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "自行车",
+"pinyin": "zìxíngchē",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "总",
+"pinyin": "zǒng",
+"kelas": "副、（动、 形）",
+"level": 3,
+"level_raw": "3（5）"
+},
+{
+"hanzi": "总是",
+"pinyin": "zǒngshì",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "嘴",
+"pinyin": "zuǐ",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "最好",
+"pinyin": "zuìhǎo",
+"kelas": "副",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "最后",
+"pinyin": "zuìhòu",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "最近",
+"pinyin": "zuìjìn",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "做客",
+"pinyin": "zuòkè",
+"kelas": "动",
+"level": 3,
+"level_raw": "3"
+},
+{
+"hanzi": "作业",
+"pinyin": "zuòyè",
+"kelas": "名",
+"level": 3,
+"level_raw": "3"
+}
+]
+}

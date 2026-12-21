@@ -1,0 +1,21 @@
+{
+  "name": "belajar-mandarin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplikasi belajar Mandarin pribadi (PWA, offline-first, tanpa backend)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1"
+  }
+}

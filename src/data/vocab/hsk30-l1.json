@@ -1,0 +1,2142 @@
+[
+{
+"hanzi": "你",
+"pinyin": "ni3",
+"arti": "kamu",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "我",
+"pinyin": "wo3",
+"arti": "saya; aku",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "他",
+"pinyin": "ta1",
+"arti": "dia (laki-laki)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "她",
+"pinyin": "ta1",
+"arti": "dia (perempuan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "我们",
+"pinyin": "wo3 men5",
+"arti": "kami; kita",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "它",
+"pinyin": "ta1",
+"arti": "dia/itu (benda atau hewan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "您",
+"pinyin": "nin2",
+"arti": "Anda (sopan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "你们",
+"pinyin": "ni3 men5",
+"arti": "kalian",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "他们",
+"pinyin": "ta1 men5",
+"arti": "mereka (laki-laki/campuran)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "她们",
+"pinyin": "ta1 men5",
+"arti": "mereka (perempuan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "它们",
+"pinyin": "ta1 men5",
+"arti": "mereka/itu (benda atau hewan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "你好",
+"pinyin": "ni3 hao3",
+"arti": "halo",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "请问",
+"pinyin": "qing3 wen4",
+"arti": "permisi, boleh bertanya",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "好",
+"pinyin": "hao3",
+"arti": "baik; bagus",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "谢谢",
+"pinyin": "xie4 xie5",
+"arti": "terima kasih",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "不客气",
+"pinyin": "bu2 ke4 qi5",
+"arti": "sama-sama; tidak perlu sungkan",
+"level": 1,
+"kategori": "sapaan",
+"alt": [
+"bu4 ke4 qi5"
+]
+},
+{
+"hanzi": "对不起",
+"pinyin": "dui4 bu5 qi3",
+"arti": "maaf",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "没关系",
+"pinyin": "mei2 guan1 xi5",
+"arti": "tidak apa-apa",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "再见",
+"pinyin": "zai4 jian4",
+"arti": "sampai jumpa",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "请",
+"pinyin": "qing3",
+"arti": "silakan; meminta",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "喂",
+"pinyin": "wei4",
+"arti": "halo (di telepon)",
+"level": 1,
+"kategori": "sapaan"
+},
+{
+"hanzi": "也",
+"pinyin": "ye3",
+"arti": "juga",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "叫",
+"pinyin": "jiao4",
+"arti": "bernama; memanggil",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "什么",
+"pinyin": "shen2 me5",
+"arti": "apa",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "名字",
+"pinyin": "ming2 zi5",
+"arti": "nama",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "认识",
+"pinyin": "ren4 shi5",
+"arti": "kenal; mengenal",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "高兴",
+"pinyin": "gao1 xing4",
+"arti": "senang; gembira",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "是",
+"pinyin": "shi4",
+"arti": "adalah; ya (menghubungkan benda)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "不",
+"pinyin": "bu4",
+"arti": "tidak",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"bu2"
+]
+},
+{
+"hanzi": "很",
+"pinyin": "hen3",
+"arti": "sangat",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "吗",
+"pinyin": "ma5",
+"arti": "partikel tanya ya/tidak",
+"level": 1,
+"kategori": "partikel"
+},
+{
+"hanzi": "一",
+"pinyin": "yi1",
+"arti": "satu",
+"level": 1,
+"kategori": "angka",
+"alt": [
+"yi2",
+"yi4"
+]
+},
+{
+"hanzi": "二",
+"pinyin": "er4",
+"arti": "dua",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "三",
+"pinyin": "san1",
+"arti": "tiga",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "四",
+"pinyin": "si4",
+"arti": "empat",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "五",
+"pinyin": "wu3",
+"arti": "lima",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "六",
+"pinyin": "liu4",
+"arti": "enam",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "七",
+"pinyin": "qi1",
+"arti": "tujuh",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "八",
+"pinyin": "ba1",
+"arti": "delapan",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "九",
+"pinyin": "jiu3",
+"arti": "sembilan",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "十",
+"pinyin": "shi2",
+"arti": "sepuluh",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "两",
+"pinyin": "liang3",
+"arti": "dua (di depan penggolong)",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "百",
+"pinyin": "bai3",
+"arti": "seratus",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "千",
+"pinyin": "qian1",
+"arti": "seribu",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "第",
+"pinyin": "di4",
+"arti": "awalan urutan (ke-)",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "零",
+"pinyin": "ling2",
+"arti": "nol",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "几",
+"pinyin": "ji3",
+"arti": "berapa (jumlah kecil)",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "多少",
+"pinyin": "duo1 shao5",
+"arti": "berapa banyak",
+"level": 1,
+"kategori": "kata tanya",
+"alt": [
+"duo1 shao3"
+]
+},
+{
+"hanzi": "多",
+"pinyin": "duo1",
+"arti": "banyak",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "少",
+"pinyin": "shao3",
+"arti": "sedikit",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "个",
+"pinyin": "ge4",
+"arti": "penggolong umum (buah/orang)",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "元",
+"pinyin": "yuan2",
+"arti": "yuan (tulisan)",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "件",
+"pinyin": "jian4",
+"arti": "penggolong pakaian/urusan",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "只",
+"pinyin": "zhi1",
+"arti": "penggolong hewan; satu sisi",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "口",
+"pinyin": "kou3",
+"arti": "mulut; penggolong anggota keluarga",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "分",
+"pinyin": "fen1",
+"arti": "sen (fen); menit",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "块",
+"pinyin": "kuai4",
+"arti": "yuan (lisan); keping",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "钱",
+"pinyin": "qian2",
+"arti": "uang",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "岁",
+"pinyin": "sui4",
+"arti": "tahun (usia)",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "些",
+"pinyin": "xie1",
+"arti": "beberapa; sedikit",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "本",
+"pinyin": "ben3",
+"arti": "penggolong buku",
+"level": 1,
+"kategori": "penggolong"
+},
+{
+"hanzi": "号",
+"pinyin": "hao4",
+"arti": "tanggal (lisan)",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "星期天",
+"pinyin": "xing1 qi1 tian1",
+"arti": "hari Minggu",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "星期日",
+"pinyin": "xing1 qi1 ri4",
+"arti": "hari Minggu (tulisan)",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "今天",
+"pinyin": "jin1 tian1",
+"arti": "hari ini",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "明天",
+"pinyin": "ming2 tian1",
+"arti": "besok",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "昨天",
+"pinyin": "zuo2 tian1",
+"arti": "kemarin",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "年",
+"pinyin": "nian2",
+"arti": "tahun",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "月",
+"pinyin": "yue4",
+"arti": "bulan",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "日",
+"pinyin": "ri4",
+"arti": "hari; tanggal",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "星期",
+"pinyin": "xing1 qi1",
+"arti": "pekan; hari dalam pekan",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "今年",
+"pinyin": "jin1 nian2",
+"arti": "tahun ini",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "明年",
+"pinyin": "ming2 nian2",
+"arti": "tahun depan",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "去年",
+"pinyin": "qu4 nian2",
+"arti": "tahun lalu",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "小时",
+"pinyin": "xiao3 shi2",
+"arti": "jam (durasi)",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "时间",
+"pinyin": "shi2 jian1",
+"arti": "waktu; durasi",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "天",
+"pinyin": "tian1",
+"arti": "hari; langit",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "现在",
+"pinyin": "xian4 zai4",
+"arti": "sekarang",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "点",
+"pinyin": "dian3",
+"arti": "pukul; titik",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "分钟",
+"pinyin": "fen1 zhong1",
+"arti": "menit",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "时候",
+"pinyin": "shi2 hou5",
+"arti": "waktu; saat",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "早上",
+"pinyin": "zao3 shang5",
+"arti": "pagi",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "白天",
+"pinyin": "bai2 tian1",
+"arti": "siang hari",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "晚上",
+"pinyin": "wan3 shang5",
+"arti": "malam",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "早饭",
+"pinyin": "zao3 fan4",
+"arti": "sarapan",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "午饭",
+"pinyin": "wu3 fan4",
+"arti": "makan siang",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "晚饭",
+"pinyin": "wan3 fan4",
+"arti": "makan malam",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "早",
+"pinyin": "zao3",
+"arti": "pagi; awal",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "晚",
+"pinyin": "wan3",
+"arti": "malam; terlambat",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "上午",
+"pinyin": "shang4 wu3",
+"arti": "pagi (sebelum tengah hari)",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "中午",
+"pinyin": "zhong1 wu3",
+"arti": "tengah hari",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "下午",
+"pinyin": "xia4 wu3",
+"arti": "siang-sore (setelah tengah hari)",
+"level": 1,
+"kategori": "waktu"
+},
+{
+"hanzi": "外",
+"pinyin": "wai4",
+"arti": "luar",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "前",
+"pinyin": "qian2",
+"arti": "depan; sebelum",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "后",
+"pinyin": "hou4",
+"arti": "belakang; sesudah",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "边",
+"pinyin": "bian1",
+"arti": "sisi; pinggir",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "外边",
+"pinyin": "wai4 bian5",
+"arti": "luar",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "这边",
+"pinyin": "zhe4 bian1",
+"arti": "sisi sini",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "那边",
+"pinyin": "na4 bian1",
+"arti": "sisi sana",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "上",
+"pinyin": "shang4",
+"arti": "atas",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "下",
+"pinyin": "xia4",
+"arti": "bawah; turun",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "里",
+"pinyin": "li3",
+"arti": "dalam",
+"level": 1,
+"kategori": "posisi"
+},
+{
+"hanzi": "在",
+"pinyin": "zai4",
+"arti": "di; berada",
+"level": 1,
+"kategori": "kata depan"
+},
+{
+"hanzi": "哥哥",
+"pinyin": "ge1 ge5",
+"arti": "kakak laki-laki",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "姐姐",
+"pinyin": "jie3 jie5",
+"arti": "kakak perempuan",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "弟弟",
+"pinyin": "di4 di5",
+"arti": "adik laki-laki",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "妹妹",
+"pinyin": "mei4 mei5",
+"arti": "adik perempuan",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "家人",
+"pinyin": "jia1 ren2",
+"arti": "anggota keluarga",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "孩子",
+"pinyin": "hai2 zi5",
+"arti": "anak",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "爸爸",
+"pinyin": "ba4 ba5",
+"arti": "ayah",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "妈妈",
+"pinyin": "ma1 ma5",
+"arti": "ibu",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "儿子",
+"pinyin": "er2 zi5",
+"arti": "anak laki-laki",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "女儿",
+"pinyin": "nü3 er2",
+"arti": "anak perempuan",
+"level": 1,
+"kategori": "keluarga"
+},
+{
+"hanzi": "女士",
+"pinyin": "nü3 shi4",
+"arti": "Ibu; Nyonya",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "男",
+"pinyin": "nan2",
+"arti": "laki-laki",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "女",
+"pinyin": "nü3",
+"arti": "perempuan",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "男朋友",
+"pinyin": "nan2 peng2 you5",
+"arti": "pacar laki-laki",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "女朋友",
+"pinyin": "nü3 peng2 you5",
+"arti": "pacar perempuan",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "朋友",
+"pinyin": "peng2 you5",
+"arti": "teman",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "同学",
+"pinyin": "tong2 xue2",
+"arti": "teman sekelas",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "老师",
+"pinyin": "lao3 shi1",
+"arti": "guru",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "学生",
+"pinyin": "xue2 sheng1",
+"arti": "pelajar; murid",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "先生",
+"pinyin": "xian1 sheng5",
+"arti": "tuan; Bapak; suami",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "这个",
+"pinyin": "zhe4 ge5",
+"arti": "yang ini",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "那个",
+"pinyin": "na4 ge5",
+"arti": "yang itu",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "哪个",
+"pinyin": "na3 ge5",
+"arti": "yang mana",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "这些",
+"pinyin": "zhe4 xie1",
+"arti": "ini (jamak)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "那些",
+"pinyin": "na4 xie1",
+"arti": "itu (jamak)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "哪些",
+"pinyin": "na3 xie1",
+"arti": "yang mana (jamak)",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "这",
+"pinyin": "zhe4",
+"arti": "ini",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "那",
+"pinyin": "na4",
+"arti": "itu",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "哪",
+"pinyin": "na3",
+"arti": "yang mana",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "谁",
+"pinyin": "shei2",
+"arti": "siapa",
+"level": 1,
+"kategori": "kata tanya",
+"alt": [
+"shui2"
+]
+},
+{
+"hanzi": "这里",
+"pinyin": "zhe4 li3",
+"arti": "di sini",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "那里",
+"pinyin": "na4 li3",
+"arti": "di sana",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "哪里",
+"pinyin": "na3 li3",
+"arti": "di mana",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "这儿",
+"pinyin": "zhe4 er5",
+"arti": "di sini (lisan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "那儿",
+"pinyin": "na4 er5",
+"arti": "di sana (lisan)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "哪儿",
+"pinyin": "na3 er5",
+"arti": "di mana (lisan)",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "大家",
+"pinyin": "da4 jia1",
+"arti": "semuanya",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "怎么",
+"pinyin": "zen3 me5",
+"arti": "bagaimana (cara)",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "怎么样",
+"pinyin": "zen3 me5 yang4",
+"arti": "bagaimana (keadaan)",
+"level": 1,
+"kategori": "kata tanya"
+},
+{
+"hanzi": "人",
+"pinyin": "ren2",
+"arti": "orang",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "可以",
+"pinyin": "ke3 yi3",
+"arti": "boleh; bisa",
+"level": 1,
+"kategori": "kata kerja bantu"
+},
+{
+"hanzi": "要",
+"pinyin": "yao4",
+"arti": "ingin; akan; perlu",
+"level": 1,
+"kategori": "kata kerja bantu"
+},
+{
+"hanzi": "不要",
+"pinyin": "bu2 yao4",
+"arti": "jangan; tidak mau",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"bu4 yao4"
+]
+},
+{
+"hanzi": "没有",
+"pinyin": "mei2 you3",
+"arti": "tidak punya; tidak ada",
+"level": 1,
+"kategori": "kata kerja",
+"alt": [
+"mei2"
+]
+},
+{
+"hanzi": "想",
+"pinyin": "xiang3",
+"arti": "ingin; berpikir",
+"level": 1,
+"kategori": "kata kerja bantu"
+},
+{
+"hanzi": "会",
+"pinyin": "hui4",
+"arti": "bisa (hasil belajar); akan",
+"level": 1,
+"kategori": "kata kerja bantu"
+},
+{
+"hanzi": "能",
+"pinyin": "neng2",
+"arti": "dapat; boleh",
+"level": 1,
+"kategori": "kata kerja bantu"
+},
+{
+"hanzi": "有",
+"pinyin": "you3",
+"arti": "punya; ada",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "的",
+"pinyin": "de5",
+"arti": "partikel kepemilikan/penjelas",
+"level": 1,
+"kategori": "partikel"
+},
+{
+"hanzi": "了",
+"pinyin": "le5",
+"arti": "partikel selesai/perubahan",
+"level": 1,
+"kategori": "partikel"
+},
+{
+"hanzi": "吧",
+"pinyin": "ba5",
+"arti": "partikel ajakan/saran",
+"level": 1,
+"kategori": "partikel"
+},
+{
+"hanzi": "非常",
+"pinyin": "fei1 chang2",
+"arti": "sangat sekali",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "真",
+"pinyin": "zhen1",
+"arti": "sungguh; benar-benar",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "还",
+"pinyin": "hai2",
+"arti": "masih; juga",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "再",
+"pinyin": "zai4",
+"arti": "lagi (belum terjadi)",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "正在",
+"pinyin": "zheng4 zai4",
+"arti": "sedang",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "呢",
+"pinyin": "ne5",
+"arti": "partikel: \"kalau…?\"",
+"level": 1,
+"kategori": "partikel"
+},
+{
+"hanzi": "都",
+"pinyin": "dou1",
+"arti": "semua; sama-sama",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "和",
+"pinyin": "he2",
+"arti": "dan; dengan",
+"level": 1,
+"kategori": "kata hubung"
+},
+{
+"hanzi": "太",
+"pinyin": "tai4",
+"arti": "terlalu; sangat",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "卖",
+"pinyin": "mai4",
+"arti": "menjual",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "问",
+"pinyin": "wen4",
+"arti": "bertanya",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "说",
+"pinyin": "shuo1",
+"arti": "berkata; berbicara",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "吃",
+"pinyin": "chi1",
+"arti": "makan",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "喝",
+"pinyin": "he1",
+"arti": "minum",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "看",
+"pinyin": "kan4",
+"arti": "melihat; menonton; membaca",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "听",
+"pinyin": "ting1",
+"arti": "mendengar",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "读",
+"pinyin": "du2",
+"arti": "membaca (bersuara)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "写",
+"pinyin": "xie3",
+"arti": "menulis",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "买",
+"pinyin": "mai3",
+"arti": "membeli",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "到",
+"pinyin": "dao4",
+"arti": "tiba; sampai",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "给",
+"pinyin": "gei3",
+"arti": "memberi",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "找",
+"pinyin": "zhao3",
+"arti": "mencari",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "去",
+"pinyin": "qu4",
+"arti": "pergi",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "来",
+"pinyin": "lai2",
+"arti": "datang",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "回",
+"pinyin": "hui2",
+"arti": "kembali; pulang",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "做",
+"pinyin": "zuo4",
+"arti": "melakukan; membuat",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "坐",
+"pinyin": "zuo4",
+"arti": "duduk; naik (kendaraan)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "住",
+"pinyin": "zhu4",
+"arti": "tinggal",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "开",
+"pinyin": "kai1",
+"arti": "membuka; mengemudi; menyalakan",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "睡",
+"pinyin": "shui4",
+"arti": "tidur",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "学",
+"pinyin": "xue2",
+"arti": "belajar (mempelajari)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "玩",
+"pinyin": "wan2",
+"arti": "bermain",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "知道",
+"pinyin": "zhi1 dao4",
+"arti": "tahu",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "觉得",
+"pinyin": "jue2 de5",
+"arti": "merasa; menganggap",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "睡觉",
+"pinyin": "shui4 jiao4",
+"arti": "tidur",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "学习",
+"pinyin": "xue2 xi2",
+"arti": "belajar",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "工作",
+"pinyin": "gong1 zuo4",
+"arti": "bekerja; pekerjaan",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "喜欢",
+"pinyin": "xi3 huan5",
+"arti": "suka",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "爱",
+"pinyin": "ai4",
+"arti": "cinta; sangat suka",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "上班",
+"pinyin": "shang4 ban1",
+"arti": "berangkat kerja",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "下班",
+"pinyin": "xia4 ban1",
+"arti": "pulang kerja",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "上课",
+"pinyin": "shang4 ke4",
+"arti": "masuk kelas",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "下课",
+"pinyin": "xia4 ke4",
+"arti": "kelas selesai",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "上学",
+"pinyin": "shang4 xue2",
+"arti": "pergi ke sekolah",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "读书",
+"pinyin": "du2 shu1",
+"arti": "membaca buku; belajar",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "看病",
+"pinyin": "kan4 bing4",
+"arti": "berobat ke dokter",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "开车",
+"pinyin": "kai1 che1",
+"arti": "mengemudi",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "做饭",
+"pinyin": "zuo4 fan4",
+"arti": "memasak",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "打电话",
+"pinyin": "da3 dian4 hua4",
+"arti": "menelepon",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "饭",
+"pinyin": "fan4",
+"arti": "nasi; hidangan",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "面包",
+"pinyin": "mian4 bao1",
+"arti": "roti",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "包子",
+"pinyin": "bao1 zi5",
+"arti": "bakpao",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "饺子",
+"pinyin": "jiao3 zi5",
+"arti": "pangsit (jiaozi)",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "鸡蛋",
+"pinyin": "ji1 dan4",
+"arti": "telur ayam",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "面条儿",
+"pinyin": "mian4 tiao2 er5",
+"arti": "mi",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "牛奶",
+"pinyin": "niu2 nai3",
+"arti": "susu",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "菜",
+"pinyin": "cai4",
+"arti": "sayur; masakan; hidangan",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "米饭",
+"pinyin": "mi3 fan4",
+"arti": "nasi",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "水果",
+"pinyin": "shui3 guo3",
+"arti": "buah",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "饭店",
+"pinyin": "fan4 dian4",
+"arti": "restoran; hotel",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "超市",
+"pinyin": "chao1 shi4",
+"arti": "supermarket",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "书店",
+"pinyin": "shu1 dian4",
+"arti": "toko buku",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "电影院",
+"pinyin": "dian4 ying3 yuan4",
+"arti": "bioskop",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "公司",
+"pinyin": "gong1 si1",
+"arti": "perusahaan",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "茶",
+"pinyin": "cha2",
+"arti": "teh",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "水",
+"pinyin": "shui3",
+"arti": "air",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "苹果",
+"pinyin": "ping2 guo3",
+"arti": "apel",
+"level": 1,
+"kategori": "makanan"
+},
+{
+"hanzi": "杯子",
+"pinyin": "bei1 zi5",
+"arti": "gelas; cangkir",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "商店",
+"pinyin": "shang1 dian4",
+"arti": "toko",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "大学",
+"pinyin": "da4 xue2",
+"arti": "universitas",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "小学",
+"pinyin": "xiao3 xue2",
+"arti": "sekolah dasar",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "中学",
+"pinyin": "zhong1 xue2",
+"arti": "sekolah menengah",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "店",
+"pinyin": "dian4",
+"arti": "toko",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "房间",
+"pinyin": "fang2 jian1",
+"arti": "kamar; ruangan",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "国",
+"pinyin": "guo2",
+"arti": "negara",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "学校",
+"pinyin": "xue2 xiao4",
+"arti": "sekolah",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "医院",
+"pinyin": "yi1 yuan4",
+"arti": "rumah sakit",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "家",
+"pinyin": "jia1",
+"arti": "rumah; keluarga",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "中国",
+"pinyin": "zhong1 guo2",
+"arti": "Tiongkok",
+"level": 1,
+"kategori": "tempat"
+},
+{
+"hanzi": "中文",
+"pinyin": "zhong1 wen2",
+"arti": "bahasa Tionghoa",
+"level": 1,
+"kategori": "bahasa"
+},
+{
+"hanzi": "汉字",
+"pinyin": "han4 zi4",
+"arti": "aksara Han (hanzi)",
+"level": 1,
+"kategori": "bahasa"
+},
+{
+"hanzi": "课",
+"pinyin": "ke4",
+"arti": "pelajaran; kelas",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "问题",
+"pinyin": "wen4 ti2",
+"arti": "pertanyaan; masalah",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "事",
+"pinyin": "shi4",
+"arti": "urusan; hal",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "没事",
+"pinyin": "mei2 shi4",
+"arti": "tidak apa-apa; tidak ada urusan",
+"level": 1,
+"kategori": "ungkapan"
+},
+{
+"hanzi": "汉语",
+"pinyin": "han4 yu3",
+"arti": "bahasa Mandarin",
+"level": 1,
+"kategori": "bahasa"
+},
+{
+"hanzi": "字",
+"pinyin": "zi4",
+"arti": "huruf; aksara",
+"level": 1,
+"kategori": "bahasa"
+},
+{
+"hanzi": "书",
+"pinyin": "shu1",
+"arti": "buku",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "车",
+"pinyin": "che1",
+"arti": "kendaraan; mobil",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "火车",
+"pinyin": "huo3 che1",
+"arti": "kereta api",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "手机",
+"pinyin": "shou3 ji1",
+"arti": "ponsel",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "电话",
+"pinyin": "dian4 hua4",
+"arti": "telepon",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "飞机",
+"pinyin": "fei1 ji1",
+"arti": "pesawat",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "出租车",
+"pinyin": "chu1 zu1 che1",
+"arti": "taksi",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "电脑",
+"pinyin": "dian4 nao3",
+"arti": "komputer",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "电视",
+"pinyin": "dian4 shi4",
+"arti": "televisi",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "电影",
+"pinyin": "dian4 ying3",
+"arti": "film",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "桌子",
+"pinyin": "zhuo1 zi5",
+"arti": "meja",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "半",
+"pinyin": "ban4",
+"arti": "setengah",
+"level": 1,
+"kategori": "angka"
+},
+{
+"hanzi": "一半",
+"pinyin": "yi2 ban4",
+"arti": "separuh",
+"level": 1,
+"kategori": "angka",
+"alt": [
+"yi1 ban4"
+]
+},
+{
+"hanzi": "一点儿",
+"pinyin": "yi4 dian3 er5",
+"arti": "sedikit",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"yi1 dian3 er5"
+]
+},
+{
+"hanzi": "有点儿",
+"pinyin": "you3 dian3 er5",
+"arti": "agak",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"you3 yi4 dian3 er5"
+]
+},
+{
+"hanzi": "一些",
+"pinyin": "yi4 xie1",
+"arti": "beberapa",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"yi1 xie1"
+]
+},
+{
+"hanzi": "有些",
+"pinyin": "you3 xie1",
+"arti": "sebagian; agak",
+"level": 1,
+"kategori": "kata keterangan"
+},
+{
+"hanzi": "有的",
+"pinyin": "you3 de5",
+"arti": "sebagian (orang/benda)",
+"level": 1,
+"kategori": "kata ganti"
+},
+{
+"hanzi": "一下",
+"pinyin": "yi2 xia4",
+"arti": "sebentar; coba",
+"level": 1,
+"kategori": "kata keterangan",
+"alt": [
+"yi1 xia4"
+]
+},
+{
+"hanzi": "们",
+"pinyin": "men5",
+"arti": "akhiran jamak",
+"level": 1,
+"kategori": "akhiran"
+},
+{
+"hanzi": "东西",
+"pinyin": "dong1 xi5",
+"arti": "barang; benda",
+"level": 1,
+"kategori": "benda",
+"alt": [
+"dong1 xi1"
+]
+},
+{
+"hanzi": "大学生",
+"pinyin": "da4 xue2 sheng1",
+"arti": "mahasiswa",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "小学生",
+"pinyin": "xiao3 xue2 sheng1",
+"arti": "siswa SD",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "中学生",
+"pinyin": "zhong1 xue2 sheng1",
+"arti": "siswa SMP/SMA",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "小朋友",
+"pinyin": "xiao3 peng2 you3",
+"arti": "anak kecil (sapaan ramah)",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "病",
+"pinyin": "bing4",
+"arti": "sakit; penyakit",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "生病",
+"pinyin": "sheng1 bing4",
+"arti": "jatuh sakit",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "起床",
+"pinyin": "qi3 chuang2",
+"arti": "bangun tidur",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "休息",
+"pinyin": "xiu1 xi5",
+"arti": "istirahat",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "说话",
+"pinyin": "shuo1 hua4",
+"arti": "berbicara",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "医生",
+"pinyin": "yi1 sheng1",
+"arti": "dokter",
+"level": 1,
+"kategori": "orang"
+},
+{
+"hanzi": "见",
+"pinyin": "jian4",
+"arti": "bertemu; melihat",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "听见",
+"pinyin": "ting1 jian4",
+"arti": "terdengar; mendengar (hasil)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "穿",
+"pinyin": "chuan1",
+"arti": "memakai (pakaian)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "唱",
+"pinyin": "chang4",
+"arti": "bernyanyi",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "歌",
+"pinyin": "ge1",
+"arti": "lagu",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "看见",
+"pinyin": "kan4 jian4",
+"arti": "melihat (terlihat)",
+"level": 1,
+"kategori": "kata kerja"
+},
+{
+"hanzi": "狗",
+"pinyin": "gou3",
+"arti": "anjing",
+"level": 1,
+"kategori": "hewan"
+},
+{
+"hanzi": "猫",
+"pinyin": "mao1",
+"arti": "kucing",
+"level": 1,
+"kategori": "hewan"
+},
+{
+"hanzi": "衣服",
+"pinyin": "yi1 fu5",
+"arti": "pakaian",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "椅子",
+"pinyin": "yi3 zi5",
+"arti": "kursi",
+"level": 1,
+"kategori": "benda"
+},
+{
+"hanzi": "新",
+"pinyin": "xin1",
+"arti": "baru",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "贵",
+"pinyin": "gui4",
+"arti": "mahal",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "便宜",
+"pinyin": "pian2 yi5",
+"arti": "murah",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "忙",
+"pinyin": "mang2",
+"arti": "sibuk",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "对",
+"pinyin": "dui4",
+"arti": "benar; betul",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "大",
+"pinyin": "da4",
+"arti": "besar",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "小",
+"pinyin": "xiao3",
+"arti": "kecil",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "漂亮",
+"pinyin": "piao4 liang5",
+"arti": "cantik; indah",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "冷",
+"pinyin": "leng3",
+"arti": "dingin",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "热",
+"pinyin": "re4",
+"arti": "panas",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "雨",
+"pinyin": "yu3",
+"arti": "hujan",
+"level": 1,
+"kategori": "alam"
+},
+{
+"hanzi": "雪",
+"pinyin": "xue3",
+"arti": "salju",
+"level": 1,
+"kategori": "alam"
+},
+{
+"hanzi": "好吃",
+"pinyin": "hao3 chi1",
+"arti": "enak (dimakan)",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "好看",
+"pinyin": "hao3 kan4",
+"arti": "bagus dilihat; cantik",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "好听",
+"pinyin": "hao3 ting1",
+"arti": "enak didengar",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "好玩儿",
+"pinyin": "hao3 wan2 er5",
+"arti": "menyenangkan; seru",
+"level": 1,
+"kategori": "kata sifat"
+},
+{
+"hanzi": "天气",
+"pinyin": "tian1 qi4",
+"arti": "cuaca",
+"level": 1,
+"kategori": "kata benda"
+},
+{
+"hanzi": "下雨",
+"pinyin": "xia4 yu3",
+"arti": "hujan; turun hujan",
+"level": 1,
+"kategori": "kata kerja"
+}
+]
